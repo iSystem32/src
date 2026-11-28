@@ -1,0 +1,9 @@
+[INDEX] using 33 of 33 files for **/*.{kt,c,i,cpp,cc,cxx,c++,hpp,hh,hxx,h++,h,ii,ino,inl,ipp,ixx,hpp.in,h.in,rs,py,rpy,pyw,cpy,gyp,gypi,pyi,ipy,java,cs,ts,go,php,php4,php5,phtml,ctp}
+[index] initializing index for 33 files.
+[index] added FROM CACHE 0 files 10.28ms, all need revalidation, 33 files are NEW, 0 where OBSOLETE
+[index] unleashed files matching: python
+[index] (sync) added 3 files 2632.89ms (retrieval: 3340ms, indexing: 2545ms) (files: vscode-vfs://github/iSystem32/src/ab5d8929/PRESUBMIT.py,vscode-vfs://github/iSystem32/src/ab5d8929/PRESUBMIT_test.py,vscode-vfs://github/iSystem32/src/ab5d8929/PRESUBMIT_test_mocks.py)
+[index] unleashed files matching: c
+[Warn  - 20:43:53] UNKNOWN languages: 'unknown/vscode-vfs://github/iSystem32/src/ba3125b/7944150e27b71a53566ea85e82f5285b79fec44e8337150b534406480b90cc4c/01a00734/src/7d4b59dd/beb50fc78b8bacdcb7bf474ca5826f9575dc058bf0f035ff1072f8b14fa51520/share/cmake-4.1/modules/CMakePlatformId.h.in'
+[Warn  - 20:43:54] UNKNOWN languages: 'unknown/vscode-vfs://github/iSystem32/src/ba3125b/7944150e27b71a53566ea85e82f5285b79fec44e8337150b534406480b90cc4c/01a00734/src/7d4b59dd/beb50fc78b8bacdcb7bf474ca5826f9575dc058bf0f035ff1072f8b14fa51520/share/cmake-4.1/modules/CMakePlatformId.h.in'
+[Warn  - 20:43:54] UNKNOWN languages: 'unknown/vscode-vfs://github/iSystem32/src/ba3125b/7944150e27b71a53566ea85e82f5285b79fec44e8337150b534406480b90cc4c/01a00734/src/7d4b59dd/beb50fc78b8bacdcb7bf474ca5826f9575dc058bf0f035ff1072f8b14fa51520/share/cmake-4.1/modules/PaxHeader/CMakePlatformId.h.in'
