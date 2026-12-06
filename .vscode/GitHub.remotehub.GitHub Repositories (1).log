@@ -1,0 +1,654 @@
+2026-12-06 03:23:04.270 [warning] Running on the web in a webworker; workspaceId=30c75073; storageUri=vscode-userdata:/User/globalStorage/github.remotehub
+2026-12-06 03:23:04.270 [info] [    2] ChangeStore.getWorkspacesWithChanges()
+2026-12-06 03:23:04.271 [info] [    6] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/settings.json)
+2026-12-06 03:23:04.271 [info] [    8] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/tasks.json)
+2026-12-06 03:23:04.271 [info] [   10] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/launch.json)
+2026-12-06 03:23:04.271 [info] [   12] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/mcp.json)
+2026-12-06 03:23:04.271 [info] [   26] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.claude/settings.json)
+2026-12-06 03:23:04.271 [info] [   28] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.github/copilot/settings.json)
+2026-12-06 03:23:04.271 [info] [   30] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.mcp.json)
+2026-12-06 03:23:04.271 [info] [   32] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.git/config)
+2026-12-06 03:23:04.271 [info] [   34] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/extensions.json)
+2026-12-06 03:23:04.271 [info] [    6] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/settings.json): Not found; no operations
+2026-12-06 03:23:04.271 [info] [    8] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/tasks.json): Not found; no operations
+2026-12-06 03:23:04.271 [info] [    6] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/settings.json) took 36 ms
+2026-12-06 03:23:04.272 [info] [   10] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/launch.json): Not found; no operations
+2026-12-06 03:23:04.272 [info] [    8] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/tasks.json) took 42 ms
+2026-12-06 03:23:04.272 [info] [   12] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/mcp.json): Not found; no operations
+2026-12-06 03:23:04.272 [info] [    2] ChangeStore.getWorkspacesWithChanges() took 182 ms
+2026-12-06 03:23:04.272 [info] [   10] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/launch.json) took 43 ms
+2026-12-06 03:23:04.272 [info] [   12] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/mcp.json) took 44 ms
+2026-12-06 03:23:04.272 [info] [   26] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.claude/settings.json): Not found; no operations
+2026-12-06 03:23:04.272 [info] [   28] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.github/copilot/settings.json): Not found; no operations
+2026-12-06 03:23:04.272 [info] [   26] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.claude/settings.json) took 60 ms
+2026-12-06 03:23:04.272 [info] [   30] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.mcp.json): Not found; no operations
+2026-12-06 03:23:04.273 [info] [   28] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.github/copilot/settings.json) took 63 ms
+2026-12-06 03:23:04.273 [info] [   32] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.git/config): Not found; no operations
+2026-12-06 03:23:04.273 [info] [   30] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.mcp.json) took 67 ms
+2026-12-06 03:23:04.273 [info] [   34] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/extensions.json): Not found; no operations
+2026-12-06 03:23:04.273 [info] [   32] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.git/config) took 69 ms
+2026-12-06 03:23:04.273 [info] [   34] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/.vscode/extensions.json) took 70 ms
+2026-12-06 03:23:04.273 [info] [   47] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, undefined)
+2026-12-06 03:23:04.273 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src: name iSystem32/src, owner iSystem32, name src, ref main
+2026-12-06 03:23:04.273 [info] [   48] GitHub.ensureAuthenticated
+2026-12-06 03:23:04.273 [info] [   49] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:23:04.273 [info] [   50] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:23:04.273 [info] [   51] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:23:04.274 [info] [   52] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:23:07.443 [warning] [   48] GitHub.ensureAuthenticated took 3146 ms
+2026-12-06 03:23:07.817 [info] [   53] GitHub.ensureAuthenticated
+2026-12-06 03:23:07.856 [info] [   53] GitHub.ensureAuthenticated took 47 ms
+2026-12-06 03:23:08.251 [info] [   47] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, undefined) • Prefetching tree for 5ded2f730229d6eb132fd81440fe1ac81020f4cb...
+2026-12-06 03:23:08.263 [info] [   55] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:23:08.264 [info] [   56] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined)
+2026-12-06 03:23:08.265 [info] [   57] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:)
+2026-12-06 03:23:08.266 [info] [   58] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:.vscode)
+2026-12-06 03:23:08.267 [info] [   55] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 7 ms
+2026-12-06 03:23:08.268 [warning] [   47] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, undefined) took 4100 ms • HEAD=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:23:08.519 [info] [   57] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:): Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb; Tree query took 206 ms • Waiting for permissions...
+2026-12-06 03:23:08.520 [info] [   57] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:23:08.521 [info] [   57] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:) took 209 ms (Filling trie took 2 ms) • Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:23:08.541 [warning] [    1] Time to root directory took 4595 ms
+2026-12-06 03:23:08.682 [info] [   97] GitHub.getFileList(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:23:08.785 [error] eval
+HttpError: Not Found
+2026-12-06 03:23:08.786 [warning] [   58] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:.vscode) took 529 ms (Tree query took 529 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:23:09.006 [warning] [   52] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 4762 ms • Up to date
+2026-12-06 03:23:09.007 [warning] [   51] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 4764 ms • to=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:23:09.122 [warning] [   50] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 4836 ms • Up to date
+2026-12-06 03:23:09.123 [warning] [   49] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 4838 ms • to=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:23:09.143 [info] [   56] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined): Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb; Tree query took 815 ms • Waiting for permissions...
+2026-12-06 03:23:09.328 [info] [   56] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:23:09.333 [warning] [   56] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined) took 996 ms (Filling trie took 178 ms) • Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:23:09.358 [info] [  128] FileTree.loadAllContent(5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:23:09.359 [info] [  129] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:23:09.360 [info] [  129] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb) • Getting .tar from memory...
+2026-12-06 03:23:09.361 [info] [  129] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:23:09.377 [warning] [   97] GitHub.getFileList(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src) took 767 ms
+2026-12-06 03:23:09.991 [warning] [  129] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 698 ms (Getting .tar from disk took 697 ms) • Skipped download
+2026-12-06 03:23:09.992 [warning] [  128] FileTree.loadAllContent(5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 701 ms (Tar cache query took 701 ms) • No cached Tar
+2026-12-06 03:23:13.247 [info] [  166] getFileContents
+2026-12-06 03:23:13.248 [info] [  167] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:23:13.251 [info] [  167] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb) • Getting .tar from memory...
+2026-12-06 03:23:13.252 [info] [  167] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:23:13.770 [info] [  166] getFileContentsRetrieved LICENSE from web took 378 ms
+2026-12-06 03:23:13.951 [warning] [  167] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 829 ms (Getting .tar from disk took 825 ms) • Skipped download
+2026-12-06 03:24:04.246 [info] [  185] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:24:04.248 [info] [  186] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:24:04.249 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:24:04.249 [info] [  186] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 15 ms • Unable to fetch branch tips
+2026-12-06 03:24:04.250 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:24:29.959 [warning] [  185] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 25688 ms • No changes detected
+2026-12-06 03:24:53.137 [info] [  199] getFileContents
+2026-12-06 03:24:53.138 [info] [  200] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:24:53.142 [info] [  200] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb) • Getting .tar from memory...
+2026-12-06 03:24:53.143 [info] [  200] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:24:53.155 [info] [  200] TarPit.getTar(github/iSystem32/src/5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 16 ms (Getting .tar from disk took 15 ms) • Skipped download
+2026-12-06 03:24:53.614 [info] [  199] getFileContentsRetrieved vendor/lib/libvideoeditor_N_za.so from web took 462 ms
+2026-12-06 03:24:53.620 [info] [  202] ChangeStore.createFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so) — 29697
+2026-12-06 03:24:53.696 [info] [  202] ChangeStore.createFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so) took 81 ms
+2026-12-06 03:24:53.724 [info] [  211] ChangeStore.deleteFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so)
+2026-12-06 03:24:53.785 [info] [  211] ChangeStore.deleteFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) took 46 ms
+2026-12-06 03:25:04.359 [info] [  242] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:25:04.360 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:25:04.360 [info] [  242] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 29 ms • Unable to fetch branch tips
+2026-12-06 03:25:04.361 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:25:06.120 [info] [  243] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so?~)
+2026-12-06 03:25:06.124 [info] [  246] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so)
+2026-12-06 03:25:06.127 [info] [  252] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:25:06.128 [info] [  253] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:25:06.129 [info] [  255] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src, undefined)
+2026-12-06 03:25:06.130 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src: name iSystem32/src, owner iSystem32, name src, ref 5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:25:06.147 [info] [  243] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so?~) took 139 ms
+2026-12-06 03:25:06.166 [info] [  246] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so) took 124 ms
+2026-12-06 03:25:06.546 [info] [  255] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src, undefined) took 485 ms • HEAD=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:25:06.563 [warning] [  253] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src, force=true, to=undefined) took 521 ms • Skipped; detached HEAD
+2026-12-06 03:25:06.564 [info] [  261] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src:5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:25:06.566 [info] [  262] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined)
+2026-12-06 03:25:06.567 [info] [  261] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src:5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 0 ms
+2026-12-06 03:25:06.568 [warning] [  252] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src, resolution=0, to=undefined) took 524 ms • Skipped; detached HEAD
+2026-12-06 03:25:06.576 [info] [  264] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src:5ded2f730229d6eb132fd81440fe1ac81020f4cb)
+2026-12-06 03:25:06.577 [info] [  265] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined)
+2026-12-06 03:25:06.578 [info] [  266] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:)
+2026-12-06 03:25:06.580 [info] [  267] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:.vscode)
+2026-12-06 03:25:06.581 [info] [  264] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2235646564326637333032323964366562313332666438313434306665316163383130323066346362227d7d/iSystem32/src:5ded2f730229d6eb132fd81440fe1ac81020f4cb) took 0 ms
+2026-12-06 03:25:06.643 [info] [  262] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined) Tree query took 68 ms • Filling trie...
+2026-12-06 03:25:06.647 [info] [  262] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined) took 69 ms (Filling trie took 0 ms) • Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:25:06.651 [info] [  268] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:vendor)
+2026-12-06 03:25:06.654 [info] [  266] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:) Tree query took 76 ms • Filling trie...
+2026-12-06 03:25:06.662 [info] [  266] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:) took 77 ms (Filling trie took 0 ms) • Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:25:06.801 [info] [  265] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined) Tree query took 95 ms • Filling trie...
+2026-12-06 03:25:06.805 [info] [  265] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:undefined) took 206 ms (Filling trie took 111 ms) • Tree=5ded2f730229d6eb132fd81440fe1ac81020f4cb
+2026-12-06 03:25:07.013 [error] eval
+HttpError: Not Found
+2026-12-06 03:25:07.014 [info] [  267] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:.vscode) took 438 ms (Tree query took 438 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:25:07.174 [info] [  268] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:vendor) Tree query took 537 ms • Filling trie...
+2026-12-06 03:25:07.175 [warning] [  268] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:vendor) took 539 ms (Filling trie took 1 ms) • Tree=9e28d7050d95ec80c8822d3a2e82fe9c35e8e85f
+2026-12-06 03:25:07.177 [info] [  269] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:vendor/lib)
+2026-12-06 03:25:07.275 [info] ChangeStore.stage(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so)
+2026-12-06 03:25:07.547 [info] [  269] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:vendor/lib) Tree query took 362 ms • Filling trie...
+2026-12-06 03:25:07.549 [info] [  269] FileTree.load(5ded2f730229d6eb132fd81440fe1ac81020f4cb:vendor/lib) took 363 ms (Filling trie took 0 ms) • Tree=11f9ea23822d5d2fe06dc079dded4140f91885eb
+2026-12-06 03:25:29.677 [info] [  289] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:25:30.109 [info] [  289] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 434 ms • No changes detected
+2026-12-06 03:25:34.709 [info] [  292] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so)
+2026-12-06 03:25:34.710 [info] [  294] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:25:34.724 [info] [  292] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/_libvideoeditor_N_za.so) took 54 ms
+2026-12-06 03:25:36.358 [info] Fast forward to 6bc1d5cf8320c4323de0ab99845a0255275c0874; rootUri=vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src
+2026-12-06 03:25:36.385 [info] [  298] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:36.429 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:25:36.435 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:25:36.591 [info] [  307] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:36.591 [info] [  308] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined)
+2026-12-06 03:25:36.592 [info] [  309] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:)
+2026-12-06 03:25:36.593 [info] [  310] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode)
+2026-12-06 03:25:36.594 [info] [  307] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874) took 0 ms
+2026-12-06 03:25:36.773 [info] [  298] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=6bc1d5cf8320c4323de0ab99845a0255275c0874) took 390 ms • Up to date
+2026-12-06 03:25:36.774 [warning] [  294] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src): Created and pushed commit 6bc1d5cf8320c4323de0ab99845a0255275c0874 took 2100 ms
+2026-12-06 03:25:37.033 [info] ChangeStore.acceptAll(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, auto)
+2026-12-06 03:25:37.059 [error] eval
+HttpError: Not Found
+2026-12-06 03:25:37.059 [info] [  310] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode) took 410 ms (Tree query took 409 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:25:37.060 [info] [  309] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:): Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874; Tree query took 420 ms • Waiting for permissions...
+2026-12-06 03:25:37.061 [info] [  309] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) Permissions query took 1 ms • Filling trie...
+2026-12-06 03:25:37.062 [info] [  309] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) took 424 ms (Filling trie took 0 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:37.115 [info] [  347] getFileContents
+2026-12-06 03:25:37.116 [info] [  348] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:37.118 [info] [  348] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874) • Getting .tar from memory...
+2026-12-06 03:25:37.119 [info] [  348] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:25:37.153 [info] [  347] getFileContentsRetrieved LICENSE from web took 68 ms
+2026-12-06 03:25:37.244 [info] [  348] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874) took 146 ms (Getting .tar from disk took 145 ms) • Skipped download
+2026-12-06 03:25:37.328 [info] [  308] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined): Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874; Tree query took 773 ms • Waiting for permissions...
+2026-12-06 03:25:37.408 [info] [  308] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:25:37.409 [warning] [  308] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) took 852 ms (Filling trie took 78 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:37.424 [info] [  375] FileTree.loadAllContent(6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:37.425 [info] [  376] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:37.428 [info] [  376] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874) • Getting .tar from memory...
+2026-12-06 03:25:37.428 [info] [  376] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:25:37.466 [info] [  376] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874) took 39 ms (Getting .tar from disk took 38 ms) • Skipped download
+2026-12-06 03:25:37.467 [info] [  375] FileTree.loadAllContent(6bc1d5cf8320c4323de0ab99845a0255275c0874) took 41 ms (Tar cache query took 41 ms) • No cached Tar
+2026-12-06 03:25:39.252 [info] [  379] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so)
+2026-12-06 03:25:39.255 [info] [  385] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:25:39.256 [info] [  386] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:25:39.256 [info] [  388] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src, undefined)
+2026-12-06 03:25:39.257 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src: name iSystem32/src, owner iSystem32, name src, ref 6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.280 [info] [  392] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, resolution=0, to=undefined)
+2026-12-06 03:25:39.280 [info] [  393] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, force=true, to=undefined)
+2026-12-06 03:25:39.281 [info] [  395] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined)
+2026-12-06 03:25:39.282 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined: name iSystem32/undefined, owner iSystem32, name undefined, ref 6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.289 [info] [  379] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) took 134 ms
+2026-12-06 03:25:39.526 [error] eval
+GraphqlResponseError: Request failed due to following response errors:
+ - Could not resolve to a Repository with the name 'iSystem32/undefined'.
+2026-12-06 03:25:39.527 [info] [  395] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined) took 253 ms
+2026-12-06 03:25:39.529 [info] [  393] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, force=true, to=undefined) took 260 ms
+2026-12-06 03:25:39.531 [info] [  392] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, resolution=0, to=undefined) took 261 ms
+2026-12-06 03:25:39.541 [info] [  397] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined)
+2026-12-06 03:25:39.543 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined: name iSystem32/undefined, owner iSystem32, name undefined, ref 6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.573 [info] [  388] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src, undefined) took 399 ms • HEAD=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.590 [info] [  386] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src, force=true, to=undefined) took 421 ms • Skipped; detached HEAD
+2026-12-06 03:25:39.592 [info] [  401] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:39.594 [info] [  402] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined)
+2026-12-06 03:25:39.596 [info] [  401] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874) took 0 ms
+2026-12-06 03:25:39.608 [info] [  404] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:39.612 [info] [  405] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined)
+2026-12-06 03:25:39.615 [info] [  406] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:)
+2026-12-06 03:25:39.618 [info] [  407] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode)
+2026-12-06 03:25:39.621 [info] [  404] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874) took 0 ms
+2026-12-06 03:25:39.624 [info] [  385] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src, resolution=0, to=undefined) took 425 ms • Skipped; detached HEAD
+2026-12-06 03:25:39.638 [info] [  402] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) Tree query took 47 ms • Filling trie...
+2026-12-06 03:25:39.640 [info] [  402] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) took 48 ms (Filling trie took 0 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.679 [info] [  406] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) Tree query took 88 ms • Filling trie...
+2026-12-06 03:25:39.681 [info] [  406] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) took 88 ms (Filling trie took 0 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.763 [info] [  405] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) Tree query took 92 ms • Filling trie...
+2026-12-06 03:25:39.766 [info] [  405] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) took 172 ms (Filling trie took 79 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:25:39.769 [info] [  414] getFileContents
+2026-12-06 03:25:39.783 [info] [  415] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:25:39.791 [info] [  415] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874) • Getting .tar from memory...
+2026-12-06 03:25:39.796 [info] [  415] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:25:39.814 [info] [  414] getFileContentsRetrieved vendor/lib/libvideoeditor_N_za.so from web took 38 ms
+2026-12-06 03:25:39.828 [error] eval
+GraphqlResponseError: Request failed due to following response errors:
+ - Could not resolve to a Repository with the name 'iSystem32/undefined'.
+2026-12-06 03:25:39.830 [info] [  397] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined) took 267 ms
+2026-12-06 03:25:39.918 [error] eval
+HttpError: Not Found
+2026-12-06 03:25:39.918 [info] [  407] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode) took 270 ms (Tree query took 270 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:25:40.097 [info] [  415] TarPit.getTar(github/iSystem32/src/6bc1d5cf8320c4323de0ab99845a0255275c0874) took 315 ms (Getting .tar from disk took 313 ms) • Skipped download
+2026-12-06 03:25:40.491 [info] ChangeStore.stage(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so)
+2026-12-06 03:26:04.125 [info] [  439] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:26:04.135 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:26:04.138 [info] [  439] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 21 ms • Unable to fetch branch tips
+2026-12-06 03:26:04.141 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:26:30.371 [info] [  452] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:26:30.660 [warning] [  452] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 546 ms • Up to date
+2026-12-06 03:26:30.998 [info] [  481] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined)
+2026-12-06 03:26:30.999 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined: name iSystem32/undefined, owner iSystem32, name undefined, ref 6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:26:31.221 [error] eval
+GraphqlResponseError: Request failed due to following response errors:
+ - Could not resolve to a Repository with the name 'iSystem32/undefined'.
+2026-12-06 03:26:31.230 [info] [  481] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined) took 233 ms
+2026-12-06 03:26:36.942 [info] [  490] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:26:38.049 [info] Fast forward to e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1; rootUri=vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src
+2026-12-06 03:26:38.088 [info] [  492] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:26:38.114 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:26:38.118 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:26:38.339 [info] [  514] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:26:38.344 [info] [  515] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined)
+2026-12-06 03:26:38.345 [info] [  516] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:)
+2026-12-06 03:26:38.346 [info] [  517] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:.vscode)
+2026-12-06 03:26:38.347 [info] [  514] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 0 ms
+2026-12-06 03:26:38.380 [info] [  492] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 287 ms • Up to date
+2026-12-06 03:26:38.381 [warning] [  490] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src): Created and pushed commit e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1 took 1443 ms
+2026-12-06 03:26:38.718 [info] ChangeStore.acceptAll(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, auto)
+2026-12-06 03:26:38.734 [info] [  526] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:26:38.734 [info] [  527] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined)
+2026-12-06 03:26:38.735 [info] [  528] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:)
+2026-12-06 03:26:38.736 [info] [  529] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode)
+2026-12-06 03:26:38.736 [info] [  526] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874) took 0 ms
+2026-12-06 03:26:38.737 [info] [  534] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined)
+2026-12-06 03:26:38.738 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined: name iSystem32/undefined, owner iSystem32, name undefined, ref 6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:26:38.754 [info] [  527] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) Tree query took 64 ms • Filling trie...
+2026-12-06 03:26:38.755 [info] [  527] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) took 159 ms (Filling trie took 94 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:26:38.758 [info] [  528] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) Tree query took 166 ms • Filling trie...
+2026-12-06 03:26:38.759 [info] [  528] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) took 166 ms (Filling trie took 0 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:26:38.763 [error] eval
+GraphqlResponseError: Request failed due to following response errors:
+ - Could not resolve to a Repository with the name 'iSystem32/undefined'.
+2026-12-06 03:26:38.764 [info] [  534] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/undefined, undefined) took 223 ms
+2026-12-06 03:26:38.769 [error] eval
+HttpError: Not Found
+2026-12-06 03:26:38.770 [info] [  529] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode) took 295 ms (Tree query took 295 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:26:38.799 [info] [  516] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:): Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1; Tree query took 428 ms • Waiting for permissions...
+2026-12-06 03:26:38.800 [info] [  516] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:26:38.801 [info] [  516] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:) took 429 ms (Filling trie took 0 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:26:38.806 [error] eval
+HttpError: Not Found
+2026-12-06 03:26:38.807 [info] [  517] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:.vscode) took 440 ms (Tree query took 440 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:26:39.147 [info] [  515] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined): Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1; Tree query took 679 ms • Waiting for permissions...
+2026-12-06 03:26:39.149 [info] [  515] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:26:39.165 [warning] [  515] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) took 733 ms (Filling trie took 52 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:26:39.174 [info] [  572] FileTree.loadAllContent(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:26:39.174 [info] [  573] TarPit.getTar(github/iSystem32/src/e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:26:39.182 [info] [  573] TarPit.getTar(github/iSystem32/src/e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) • Getting .tar from memory...
+2026-12-06 03:26:39.183 [info] [  573] TarPit.getTar(github/iSystem32/src/e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:26:39.552 [info] [  573] TarPit.getTar(github/iSystem32/src/e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 457 ms (Getting .tar from disk took 456 ms) • Skipped download
+2026-12-06 03:26:39.555 [info] [  572] FileTree.loadAllContent(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 461 ms (Tar cache query took 460 ms) • No cached Tar
+2026-12-06 03:27:04.107 [info] [  600] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:27:04.126 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:27:04.131 [info] [  600] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 24 ms • Unable to fetch branch tips
+2026-12-06 03:27:04.133 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:27:13.473 [info] [  607] ChangeStore.createFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) — 2843199
+2026-12-06 03:27:13.896 [info] [  607] ChangeStore.createFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) took 422 ms
+2026-12-06 03:27:14.110 [info] [  622] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so)
+2026-12-06 03:27:14.275 [info] [  622] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) took 237 ms
+2026-12-06 03:27:14.580 [info] [  641] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src) — 4
+2026-12-06 03:27:14.583 [info] [  641] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src) took 11 ms
+2026-12-06 03:27:14.600 [info] [  644] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src) — 4
+2026-12-06 03:27:14.602 [info] [  644] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src) took 2 ms
+2026-12-06 03:27:14.665 [info] [  647] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor) — 2
+2026-12-06 03:27:14.666 [info] [  647] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor) took 3 ms
+2026-12-06 03:27:14.677 [info] [  651] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib) — 3
+2026-12-06 03:27:14.732 [info] [  651] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib) took 1 ms
+2026-12-06 03:27:14.740 [info] [  654] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor) — 2
+2026-12-06 03:27:14.741 [info] [  654] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor) took 1 ms
+2026-12-06 03:27:14.776 [info] [  658] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/firmware) — 3
+2026-12-06 03:27:14.777 [info] [  658] ChangeStore.updateDirectoryEntries(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/firmware) took 2 ms
+2026-12-06 03:27:31.222 [info] [  660] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:27:31.245 [info] [  660] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 320 ms • Up to date
+2026-12-06 03:27:45.268 [info] [  695] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so)
+2026-12-06 03:27:45.269 [info] [  697] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:27:45.505 [warning] [  695] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) took 555 ms
+2026-12-06 03:27:55.539 [info] Fast forward to 6571c6f69c01133cb588fbefee017ff4ceff5553; rootUri=vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src
+2026-12-06 03:27:55.556 [info] [  700] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=6571c6f69c01133cb588fbefee017ff4ceff5553)
+2026-12-06 03:27:55.597 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:27:55.604 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:27:55.786 [info] [  724] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so)
+2026-12-06 03:27:55.787 [info] [  726] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:27:55.790 [info] [  729] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:6571c6f69c01133cb588fbefee017ff4ceff5553)
+2026-12-06 03:27:55.791 [info] [  730] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:undefined)
+2026-12-06 03:27:55.792 [info] [  731] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:)
+2026-12-06 03:27:55.793 [info] [  732] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:.vscode)
+2026-12-06 03:27:55.794 [info] [  729] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:6571c6f69c01133cb588fbefee017ff4ceff5553) took 1 ms
+2026-12-06 03:27:55.864 [info] [  700] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=6571c6f69c01133cb588fbefee017ff4ceff5553) took 274 ms • Up to date
+2026-12-06 03:27:55.865 [warning] [  697] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src): Created and pushed commit 6571c6f69c01133cb588fbefee017ff4ceff5553 took 10892 ms
+2026-12-06 03:27:56.194 [info] ChangeStore.acceptAll(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, auto)
+2026-12-06 03:27:56.231 [info] [  739] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874)
+2026-12-06 03:27:56.231 [info] [  740] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined)
+2026-12-06 03:27:56.232 [info] [  741] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:)
+2026-12-06 03:27:56.232 [info] [  742] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode)
+2026-12-06 03:27:56.234 [info] [  739] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2236626331643563663833323063343332336465306162393938343561303235353237356330383734227d7d/iSystem32/src:6bc1d5cf8320c4323de0ab99845a0255275c0874) took 0 ms
+2026-12-06 03:27:56.258 [info] [  741] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) Tree query took 112 ms • Filling trie...
+2026-12-06 03:27:56.258 [info] [  741] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:) took 112 ms (Filling trie took 0 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:27:56.259 [info] [  740] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) Tree query took 113 ms • Filling trie...
+2026-12-06 03:27:56.260 [info] [  740] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:undefined) took 152 ms (Filling trie took 38 ms) • Tree=6bc1d5cf8320c4323de0ab99845a0255275c0874
+2026-12-06 03:27:56.263 [info] [  731] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:): Tree=6571c6f69c01133cb588fbefee017ff4ceff5553; Tree query took 365 ms • Waiting for permissions...
+2026-12-06 03:27:56.263 [info] [  731] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:27:56.264 [info] [  731] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:) took 366 ms (Filling trie took 0 ms) • Tree=6571c6f69c01133cb588fbefee017ff4ceff5553
+2026-12-06 03:27:56.297 [error] eval
+HttpError: Not Found
+2026-12-06 03:27:56.297 [info] [  732] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:.vscode) took 386 ms (Tree query took 386 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:27:56.322 [error] eval
+HttpError: Not Found
+2026-12-06 03:27:56.323 [info] [  742] FileTree.load(6bc1d5cf8320c4323de0ab99845a0255275c0874:.vscode) took 330 ms (Tree query took 329 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:27:56.327 [info] [  730] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:undefined): Tree=6571c6f69c01133cb588fbefee017ff4ceff5553; Tree query took 461 ms • Waiting for permissions...
+2026-12-06 03:27:56.328 [info] [  730] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:undefined) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:27:56.329 [warning] [  730] FileTree.load(6571c6f69c01133cb588fbefee017ff4ceff5553:undefined) took 515 ms (Filling trie took 53 ms) • Tree=6571c6f69c01133cb588fbefee017ff4ceff5553
+2026-12-06 03:27:56.331 [info] [  758] FileTree.loadAllContent(6571c6f69c01133cb588fbefee017ff4ceff5553)
+2026-12-06 03:27:56.331 [info] [  759] TarPit.getTar(github/iSystem32/src/6571c6f69c01133cb588fbefee017ff4ceff5553)
+2026-12-06 03:27:56.333 [info] [  759] TarPit.getTar(github/iSystem32/src/6571c6f69c01133cb588fbefee017ff4ceff5553) • Getting .tar from memory...
+2026-12-06 03:27:56.334 [info] [  759] TarPit.getTar(github/iSystem32/src/6571c6f69c01133cb588fbefee017ff4ceff5553): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:27:56.459 [warning] [  724] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so) took 680 ms
+2026-12-06 03:27:58.949 [warning] [  759] TarPit.getTar(github/iSystem32/src/6571c6f69c01133cb588fbefee017ff4ceff5553) took 2639 ms (Getting .tar from disk took 2638 ms) • Skipped download
+2026-12-06 03:27:58.952 [warning] [  758] FileTree.loadAllContent(6571c6f69c01133cb588fbefee017ff4ceff5553) took 2640 ms (Tar cache query took 2640 ms) • No cached Tar
+2026-12-06 03:27:59.598 [info] [  784] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so?~)
+2026-12-06 03:27:59.606 [info] [  790] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:27:59.607 [info] [  791] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:27:59.608 [info] [  793] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src, undefined)
+2026-12-06 03:27:59.609 [info] Parsed metadata for vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src: name iSystem32/src, owner iSystem32, name src, ref e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:27:59.629 [info] [  784] ChangeStore.readFile(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src/vendor/lib/libvideoeditor_N_za.so?~) took 101 ms
+2026-12-06 03:28:00.575 [warning] [  793] GitHub.createMetadata(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src, undefined) took 1031 ms • HEAD=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:28:00.612 [warning] [  791] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src, force=true, to=undefined) took 1059 ms • Skipped; detached HEAD
+2026-12-06 03:28:00.616 [info] [  799] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:28:00.626 [info] [  800] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined)
+2026-12-06 03:28:00.628 [info] [  799] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 0 ms
+2026-12-06 03:28:00.630 [warning] [  790] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src, resolution=0, to=undefined) took 1065 ms • Skipped; detached HEAD
+2026-12-06 03:28:00.632 [info] [  802] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:28:00.634 [info] [  803] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined)
+2026-12-06 03:28:00.636 [info] [  804] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:)
+2026-12-06 03:28:00.640 [info] [  805] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:.vscode)
+2026-12-06 03:28:00.642 [info] [  802] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 1 ms
+2026-12-06 03:28:00.659 [info] [  800] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) Tree query took 59 ms • Filling trie...
+2026-12-06 03:28:00.660 [info] [  800] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) took 60 ms (Filling trie took 0 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:28:00.662 [info] [  806] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:vendor)
+2026-12-06 03:28:00.694 [info] [  804] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:) Tree query took 62 ms • Filling trie...
+2026-12-06 03:28:00.695 [info] [  804] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:) took 63 ms (Filling trie took 0 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:28:00.761 [info] [  803] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) Tree query took 65 ms • Filling trie...
+2026-12-06 03:28:00.763 [info] [  803] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) took 131 ms (Filling trie took 65 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:28:01.500 [error] eval
+HttpError: Not Found
+2026-12-06 03:28:01.503 [warning] [  805] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:.vscode) took 870 ms (Tree query took 870 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:28:02.162 [info] [  806] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:vendor) Tree query took 1498 ms • Filling trie...
+2026-12-06 03:28:02.170 [warning] [  806] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:vendor) took 1499 ms (Filling trie took 0 ms) • Tree=fbf8ae4229b0e5bb0e3966e8ae6e5dcad81a8372
+2026-12-06 03:28:02.175 [info] [  807] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:vendor/lib)
+2026-12-06 03:28:02.750 [info] [  807] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:vendor/lib) Tree query took 576 ms • Filling trie...
+2026-12-06 03:28:02.754 [warning] [  807] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:vendor/lib) took 576 ms (Filling trie took 0 ms) • Tree=d586c5eac3455c4c0c4bb549e4dbad725a2f2e93
+2026-12-06 03:28:04.138 [info] [  810] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:28:04.153 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:28:04.155 [info] [  810] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 20 ms • Unable to fetch branch tips
+2026-12-06 03:28:04.166 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:28:04.904 [info] Fast forward to 39e55c6ee4df5a2e8881fb68c9beb21860403aa3; rootUri=vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src
+2026-12-06 03:28:04.974 [info] [  813] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:04.975 [info] [  814] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined)
+2026-12-06 03:28:04.976 [info] [  815] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:)
+2026-12-06 03:28:04.976 [info] [  816] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:.vscode)
+2026-12-06 03:28:04.978 [info] [  813] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 1 ms
+2026-12-06 03:28:04.992 [info] [  825] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:05.002 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:28:05.004 [info] GitHubFS.onRefreshOrRepositoryChanged(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src)
+2026-12-06 03:28:05.160 [info] [  847] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:05.161 [info] [  848] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined)
+2026-12-06 03:28:05.162 [info] [  849] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:)
+2026-12-06 03:28:05.163 [info] [  850] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:.vscode)
+2026-12-06 03:28:05.164 [info] [  847] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src:39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 0 ms
+2026-12-06 03:28:05.281 [info] [  825] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 282 ms • Up to date
+2026-12-06 03:28:05.285 [warning] [  726] GitHub.createAndPushCommit(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src): Created and pushed commit 39e55c6ee4df5a2e8881fb68c9beb21860403aa3 took 9495 ms
+2026-12-06 03:28:05.287 [info] ChangeStore.acceptAll(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, auto)
+2026-12-06 03:28:05.452 [info] [  815] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:): Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3; Tree query took 379 ms • Waiting for permissions...
+2026-12-06 03:28:05.518 [info] [  815] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:28:05.519 [info] [  815] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:) took 380 ms (Filling trie took 0 ms) • Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:28:05.534 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/ba3125b): Repository changed; firing change event...
+2026-12-06 03:28:05.538 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/ab5d8929): Repository changed; firing change event...
+2026-12-06 03:28:05.582 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/LICENSE): Repository changed; firing change event...
+2026-12-06 03:28:05.584 [error] eval
+HttpError: Not Found
+2026-12-06 03:28:05.585 [info] [  816] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:.vscode) took 410 ms (Tree query took 409 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:28:05.585 [info] [  849] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:): Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3; Tree query took 226 ms • Waiting for permissions...
+2026-12-06 03:28:05.586 [info] [  849] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:28:05.587 [info] [  849] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:) took 226 ms (Filling trie took 0 ms) • Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:28:05.598 [info] [  814] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined): Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3; Tree query took 572 ms • Waiting for permissions...
+2026-12-06 03:28:05.600 [info] [  814] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:28:05.601 [warning] [  814] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined) took 621 ms (Filling trie took 47 ms) • Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:28:05.681 [info] [  848] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined): Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3; Tree query took 530 ms • Waiting for permissions...
+2026-12-06 03:28:05.730 [info] [  848] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined) Permissions query took 0 ms • Filling trie...
+2026-12-06 03:28:05.731 [warning] [  848] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:undefined) took 579 ms (Filling trie took 48 ms) • Tree=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:28:05.762 [info] [  897] FileTree.loadAllContent(39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:05.763 [info] [  898] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:05.765 [info] [  898] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:28:05.766 [info] [  898] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:28:05.769 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/firmware): Repository changed; firing change event...
+2026-12-06 03:28:05.773 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/firmware/bcm4358A3_V0083.0139.hcd): Repository changed; firing change event...
+2026-12-06 03:28:05.775 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libknox_remotedesktopclient.so): Repository changed; firing change event...
+2026-12-06 03:28:05.779 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/lib/libbt-vendor.so): Repository changed; firing change event...
+2026-12-06 03:28:05.782 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/firmware/seiren_fw_sram.bin): Repository changed; firing change event...
+2026-12-06 03:28:05.785 [info] GitHubFS.stat(github://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src/vendor/firmware/hevc_fw.bin): Repository changed; firing change event...
+2026-12-06 03:28:05.786 [info] [  899] FileTree.loadAllContent(39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:05.818 [error] eval
+HttpError: Not Found
+2026-12-06 03:28:05.819 [warning] [  850] FileTree.load(39e55c6ee4df5a2e8881fb68c9beb21860403aa3:.vscode) took 643 ms (Tree query took 643 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:28:05.927 [info] [  898] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 164 ms (Getting .tar from disk took 163 ms) • Skipped download
+2026-12-06 03:28:05.928 [info] [  897] FileTree.loadAllContent(39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 166 ms (Tar cache query took 165 ms) • No cached Tar
+2026-12-06 03:28:05.929 [info] [  899] FileTree.loadAllContent(39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 156 ms (Tar cache query took 156 ms) • No cached Tar
+2026-12-06 03:28:27.120 [info] [  911] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1)
+2026-12-06 03:28:27.121 [info] [  912] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined)
+2026-12-06 03:28:27.122 [info] [  913] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:)
+2026-12-06 03:28:27.122 [info] [  914] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:.vscode)
+2026-12-06 03:28:27.123 [info] [  911] GitHub.createFileTree(github://github%2B7b2276223a312c22726566223a7b2274797065223a322c226964223a2265396434316431333562376563643266336239363662326139333162663738623362393331336431227d7d/iSystem32/src:e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1) took 2 ms
+2026-12-06 03:28:27.141 [info] [  916] getFileContents
+2026-12-06 03:28:27.141 [info] [  917] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:27.144 [info] [  917] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:28:27.145 [info] [  917] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:28:27.150 [info] [  913] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:) Tree query took 82 ms • Filling trie...
+2026-12-06 03:28:27.151 [info] [  913] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:) took 82 ms (Filling trie took 0 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:28:27.154 [info] [  912] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) Tree query took 123 ms • Filling trie...
+2026-12-06 03:28:27.155 [info] [  912] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:undefined) took 166 ms (Filling trie took 43 ms) • Tree=e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1
+2026-12-06 03:28:27.167 [info] [  917] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 137 ms (Getting .tar from disk took 136 ms) • Skipped download
+2026-12-06 03:28:27.303 [error] eval
+HttpError: Not Found
+2026-12-06 03:28:27.305 [info] [  914] FileTree.load(e9d41d135b7ecd2f3b966b2a931bf78b3b9313d1:.vscode) took 316 ms (Tree query took 316 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 03:28:28.426 [warning] [  916] getFileContentsRetrieved vendor/lib/libvideoeditor_N_za.so from web took 1325 ms
+2026-12-06 03:28:32.746 [info] [  919] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:28:32.746 [info] [  919] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 275 ms • Up to date
+2026-12-06 03:28:50.019 [info] [  970] getFileContents
+2026-12-06 03:28:50.019 [info] [  971] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:50.021 [info] [  971] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:28:50.022 [info] [  971] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:28:50.035 [info] [  971] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 172 ms (Getting .tar from disk took 170 ms) • Skipped download
+2026-12-06 03:28:50.222 [info] [  970] getFileContentsRetrieved vendor/lib/libknox_remotedesktopclient.so from web took 360 ms
+2026-12-06 03:28:53.565 [info] [  976] getFileContents
+2026-12-06 03:28:53.565 [info] [  977] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:53.567 [info] [  977] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:28:53.568 [info] [  977] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:28:53.599 [info] [  977] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 95 ms (Getting .tar from disk took 93 ms) • Skipped download
+2026-12-06 03:28:53.855 [info] [  976] getFileContentsRetrieved vendor/lib/libbt-vendor.so from web took 367 ms
+2026-12-06 03:28:55.278 [info] [  982] getFileContents
+2026-12-06 03:28:55.279 [info] [  983] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:55.282 [info] [  983] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:28:55.283 [info] [  983] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:28:55.287 [info] [  982] getFileContentsRetrieved vendor/lib/_libvideoeditor_N_za.so from web took 46 ms
+2026-12-06 03:28:55.456 [info] [  983] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 227 ms (Getting .tar from disk took 224 ms) • Skipped download
+2026-12-06 03:28:58.302 [info] [  988] getFileContents
+2026-12-06 03:28:58.303 [info] [  989] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:28:58.305 [info] [  989] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:28:58.305 [info] [  989] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:28:58.377 [info] [  989] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 133 ms (Getting .tar from disk took 131 ms) • Skipped download
+2026-12-06 03:28:58.693 [info] [  988] getFileContentsRetrieved vendor/firmware/seiren_fw_sram.bin from web took 472 ms
+2026-12-06 03:29:00.043 [info] [  994] getFileContents
+2026-12-06 03:29:00.044 [info] [  995] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:29:00.046 [info] [  995] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:29:00.046 [info] [  995] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:29:00.065 [info] [  995] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 74 ms (Getting .tar from disk took 72 ms) • Skipped download
+2026-12-06 03:29:00.458 [info] [  994] getFileContentsRetrieved vendor/firmware/hevc_fw.bin from web took 432 ms
+2026-12-06 03:29:01.690 [info] [ 1000] getFileContents
+2026-12-06 03:29:01.691 [info] [ 1001] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3)
+2026-12-06 03:29:01.693 [info] [ 1001] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) • Getting .tar from memory...
+2026-12-06 03:29:01.693 [info] [ 1001] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 03:29:01.710 [info] [ 1001] TarPit.getTar(github/iSystem32/src/39e55c6ee4df5a2e8881fb68c9beb21860403aa3) took 93 ms (Getting .tar from disk took 90 ms) • Skipped download
+2026-12-06 03:29:01.997 [info] [ 1000] getFileContentsRetrieved vendor/firmware/bcm4358A3_V0083.0139.hcd from web took 383 ms
+2026-12-06 03:29:04.166 [info] [ 1005] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:29:04.183 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:29:04.189 [info] [ 1005] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 19 ms • Unable to fetch branch tips
+2026-12-06 03:29:04.193 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:29:33.362 [info] [ 1012] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:29:33.364 [info] [ 1012] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 350 ms • No changes detected
+2026-12-06 03:30:04.198 [info] [ 1015] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:30:04.208 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:30:04.212 [info] [ 1015] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 17 ms • Unable to fetch branch tips
+2026-12-06 03:30:04.215 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:30:33.147 [info] [ 1018] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:30:33.743 [warning] [ 1018] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 625 ms • No changes detected
+2026-12-06 03:31:04.430 [info] [ 1029] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:31:04.431 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:31:04.432 [info] [ 1029] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 12 ms • Unable to fetch branch tips
+2026-12-06 03:31:04.433 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:31:36.244 [info] [ 1037] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:31:36.248 [warning] [ 1037] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 509 ms • No changes detected
+2026-12-06 03:32:04.241 [info] [ 1042] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:32:04.249 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:32:04.253 [info] [ 1042] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 15 ms • Unable to fetch branch tips
+2026-12-06 03:32:04.256 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:32:34.586 [info] [ 1047] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:32:34.815 [warning] [ 1047] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 551 ms • No changes detected
+2026-12-06 03:33:04.264 [info] [ 1048] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:33:04.272 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:33:04.277 [info] [ 1048] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 15 ms • Unable to fetch branch tips
+2026-12-06 03:33:04.280 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:33:34.823 [info] [ 1049] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:33:35.174 [info] [ 1049] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 323 ms • No changes detected
+2026-12-06 03:34:04.463 [info] [ 1050] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:34:04.464 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:34:04.464 [info] [ 1050] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 14 ms • Unable to fetch branch tips
+2026-12-06 03:34:04.465 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:34:35.156 [info] [ 1051] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:34:36.147 [warning] [ 1051] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 655 ms • No changes detected
+2026-12-06 03:35:04.324 [info] [ 1052] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:35:04.771 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:35:04.772 [info] [ 1052] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 17 ms • Unable to fetch branch tips
+2026-12-06 03:35:04.773 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:35:15.938 [info] [ 1054] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:35:15.953 [info] [ 1055] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:35:16.219 [info] [ 1055] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 288 ms • Up to date
+2026-12-06 03:35:16.231 [info] [ 1054] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 294 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:35:35.819 [info] [ 1057] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:35:36.350 [warning] [ 1057] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 516 ms • No changes detected
+2026-12-06 03:36:04.333 [info] [ 1061] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:36:04.355 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:36:04.369 [info] [ 1061] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 26 ms • Unable to fetch branch tips
+2026-12-06 03:36:04.382 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:36:36.346 [info] [ 1062] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:36:36.841 [info] [ 1062] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 499 ms • No changes detected
+2026-12-06 03:36:39.962 [info] [ 1064] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:36:39.963 [info] [ 1065] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:36:39.964 [info] [ 1065] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 281 ms • Up to date
+2026-12-06 03:36:39.964 [info] [ 1064] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 283 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:36:41.837 [info] [ 1068] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:36:41.838 [info] [ 1069] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:36:42.221 [info] [ 1069] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 398 ms • Up to date
+2026-12-06 03:36:42.222 [info] [ 1068] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 401 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:37:04.374 [info] [ 1071] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:37:04.384 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:37:04.387 [info] [ 1071] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 14 ms • Unable to fetch branch tips
+2026-12-06 03:37:04.389 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:37:36.849 [info] [ 1072] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:37:37.125 [info] [ 1072] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 278 ms • No changes detected
+2026-12-06 03:38:04.403 [info] [ 1073] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:38:04.414 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:38:04.418 [info] [ 1073] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 18 ms • Unable to fetch branch tips
+2026-12-06 03:38:04.421 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:38:37.131 [info] [ 1081] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:38:37.493 [info] [ 1081] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 359 ms • No changes detected
+2026-12-06 03:39:04.443 [info] [ 1082] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:39:04.456 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:39:04.458 [info] [ 1082] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 25 ms • Unable to fetch branch tips
+2026-12-06 03:39:04.461 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:39:36.375 [info] [ 1084] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:39:36.376 [info] [ 1085] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:39:36.719 [info] [ 1085] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 302 ms • Up to date
+2026-12-06 03:39:36.720 [info] [ 1084] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 304 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:39:37.495 [info] [ 1087] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:39:37.904 [info] [ 1087] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 407 ms • No changes detected
+2026-12-06 03:39:39.712 [info] [ 1089] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:39:39.726 [info] [ 1090] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:39:40.063 [info] [ 1090] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 328 ms • Up to date
+2026-12-06 03:39:40.064 [info] [ 1089] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 331 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:39:43.636 [info] [ 1093] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:39:43.641 [info] [ 1094] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:39:43.927 [info] [ 1094] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 304 ms • Up to date
+2026-12-06 03:39:43.929 [info] [ 1093] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 313 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:40:04.466 [info] [ 1096] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:40:04.478 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:40:04.482 [info] [ 1096] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 20 ms • Unable to fetch branch tips
+2026-12-06 03:40:04.485 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:40:28.001 [info] [ 1098] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:40:28.002 [info] [ 1099] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:40:28.814 [warning] [ 1099] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 829 ms • Up to date
+2026-12-06 03:40:28.819 [warning] [ 1098] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 832 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:40:37.927 [info] [ 1111] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:40:38.463 [warning] [ 1111] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 553 ms • No changes detected
+2026-12-06 03:40:39.536 [info] [ 1113] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:40:39.537 [info] [ 1114] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:40:39.846 [info] [ 1114] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 294 ms • Up to date
+2026-12-06 03:40:39.847 [info] [ 1113] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 296 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:41:04.493 [info] [ 1116] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:41:04.502 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:41:04.506 [info] [ 1116] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 15 ms • Unable to fetch branch tips
+2026-12-06 03:41:04.510 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 03:41:09.423 [info] [ 1118] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:41:09.424 [info] [ 1119] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:41:09.435 [info] [ 1119] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 306 ms • Up to date
+2026-12-06 03:41:09.436 [info] [ 1118] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 309 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:41:22.734 [info] [ 1122] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:41:22.738 [info] [ 1123] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:41:22.833 [info] [ 1123] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 393 ms • Up to date
+2026-12-06 03:41:22.836 [info] [ 1122] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 398 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:41:35.849 [info] [ 1126] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:41:35.852 [info] [ 1127] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:41:35.975 [info] [ 1127] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 430 ms • Up to date
+2026-12-06 03:41:35.979 [info] [ 1126] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 434 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:41:37.690 [info] [ 1130] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined)
+2026-12-06 03:41:37.692 [info] [ 1131] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined)
+2026-12-06 03:41:37.906 [info] [ 1131] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=true, to=undefined) took 241 ms • Up to date
+2026-12-06 03:41:37.940 [info] [ 1130] GitHub.sync(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, resolution=0, to=undefined) took 246 ms • to=39e55c6ee4df5a2e8881fb68c9beb21860403aa3
+2026-12-06 03:41:38.506 [info] [ 1132] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:41:38.775 [info] [ 1132] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 287 ms • No changes detected
+2026-12-06 03:42:04.527 [info] [ 1134] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined)
+2026-12-06 03:42:04.535 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 03:42:04.541 [info] [ 1134] GitHub.fetch(vscode-vfs://github%2B7b2276223a312c22726566223a7b2274797065223a342c226964223a226d61696e227d7d/iSystem32/src, force=undefined, to=undefined) took 27 ms • Unable to fetch branch tips
+2026-12-06 03:42:04.548 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository

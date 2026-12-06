@@ -1,0 +1,47 @@
+2026-12-05 21:31:01.566 [info] Extension host started
+2026-12-05 21:31:01.668 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-12-05 21:31:06.886 [error] No bundle location found for extension vscode.emmet
+2026-12-05 21:31:08.189 [info] Extension host started
+2026-12-05 21:31:08.284 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-12-05 21:31:08.290 [info] ExtensionService#_doActivateExtension ms-vscode.remote-repositories, startup: false, activationEvent: 'onFileSystem:vscode-vfs'
+2026-12-05 21:31:10.931 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:31:10.937 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
+2026-12-05 21:31:11.336 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:31:11.340 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
+2026-12-05 21:31:11.905 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:31:11.910 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
+2026-12-05 21:31:12.316 [error] TypeError: Cannot read properties of undefined (reading 'onDidChangeTimeline')
+	at eP.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:94763)
+	at Object.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:170076)
+	at Qc.ensureProviderRegistration (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:3669)
+	at Qc.onProvidersChanged (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:1194)
+	at w._deliver (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3606)
+	at w.fire (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3924)
+	at fa.register (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:63:5308)
+	at Object.registerVirtualProviderService (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:630:52051)
+	at eval (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:195:13325)
+2026-12-05 21:31:12.369 [error] TypeError: Cannot read properties of undefined (reading 'onDidChangeTimeline')
+	at eP.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:94763)
+	at Object.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:170076)
+	at Qc.ensureProviderRegistration (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:3669)
+	at Qc.onProvidersChanged (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:1194)
+	at w._deliver (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3606)
+	at w.fire (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3924)
+	at fa.register (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:63:5308)
+	at Object.registerVirtualProviderService (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:630:52169)
+	at eval (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:195:13325)
+2026-12-05 21:31:13.088 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:31:13.092 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
+2026-12-05 21:31:14.090 [warning] Using default string since no string found in i18n bundle that has the key: Configure {0} before signing in to GitHub Enterprise.
+2026-12-05 21:31:14.484 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:31:14.489 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
+2026-12-05 21:31:21.176 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:31:21.196 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
+2026-12-05 21:38:47.808 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:markdown'
+2026-12-05 21:38:47.814 [info] ExtensionService#_doActivateExtension vscode.markdown-language-features, startup: false, activationEvent: 'onLanguage:markdown'
+2026-12-05 21:38:51.100 [info] ExtensionService#_doActivateExtension vscode.markdown-math, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-12-05 21:38:51.105 [info] ExtensionService#_doActivateExtension vscode.mermaid-markdown-features, startup: false, activationEvent: 'api', root cause: vscode.markdown-language-features
+2026-12-05 21:38:51.599 [error] No bundle location found for extension vscode.markdown-math
+2026-12-05 21:38:51.740 [error] No bundle location found for extension vscode.mermaid-markdown-features
+2026-12-05 21:41:26.801 [warning] Using default string since no string found in i18n bundle that has the key: (Current Change)
+2026-12-05 21:41:26.807 [warning] Using default string since no string found in i18n bundle that has the key: (Incoming Change)
