@@ -1,0 +1,80 @@
+2026-12-06 22:13:55.837 [info] [AutoSync] Using settings sync service https://vscode-sync.trafficmanager.net/
+2026-12-06 22:13:55.838 [info] [AutoSync] Enabled.
+2026-12-06 22:13:55.838 [info] [AutoSync] Suspended until auth token is available.
+2026-12-06 22:14:12.937 [info] [AutoSync] Triggered by Interval
+2026-12-06 22:14:12.938 [info] Sync started.
+2026-12-06 22:14:14.518 [info] Settings: Last sync resource does not exist locally.
+2026-12-06 22:14:20.495 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:14:20.612 [info] GlobalState: Last sync resource does not exist locally.
+2026-12-06 22:14:21.510 [info] GlobalState: Last sync resource does not exist locally.
+2026-12-06 22:14:23.338 [info] GlobalState: Updated remote ui state. Updated: recently.opened.
+2026-12-06 22:14:23.624 [info] GlobalState: Updated last synchronized ui state
+2026-12-06 22:14:23.965 [info] Extensions: Last sync resource does not exist locally.
+2026-12-06 22:14:25.516 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:14:25.541 [info] Prompts: Last sync resource does not exist locally.
+2026-12-06 22:14:25.826 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:14:25.830 [info] Sync done. Took 12892ms
+2026-12-06 22:14:25.836 [info] [AutoSync] Triggered by Activity
+2026-12-06 22:14:25.837 [info] Sync started.
+2026-12-06 22:14:26.265 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:14:26.299 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:14:26.515 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:14:26.525 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:14:26.527 [info] Sync done. Took 690ms
+2026-12-06 22:14:26.529 [info] [AutoSync] Triggered by Activity
+2026-12-06 22:14:26.529 [info] Sync started.
+2026-12-06 22:14:26.932 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:14:27.027 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:14:27.216 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:14:27.234 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:14:27.236 [info] Sync done. Took 707ms
+2026-12-06 22:14:56.927 [info] [AutoSync] Triggered by Activity
+2026-12-06 22:14:56.928 [info] Sync started.
+2026-12-06 22:14:57.348 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:14:57.382 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:14:57.823 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:14:57.928 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:14:57.930 [info] Sync done. Took 1002ms
+2026-12-06 22:15:10.325 [info] [AutoSync] Triggered by Activity
+2026-12-06 22:15:10.325 [info] Sync started.
+2026-12-06 22:15:10.768 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:15:10.828 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:15:11.124 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:15:11.151 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:15:11.153 [info] Sync done. Took 828ms
+2026-12-06 22:20:11.480 [info] [AutoSync] Triggered by Interval
+2026-12-06 22:20:11.480 [info] Sync started.
+2026-12-06 22:20:12.340 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:20:12.385 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:20:12.681 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:20:12.695 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:20:12.697 [info] Sync done. Took 1217ms
+2026-12-06 22:25:13.021 [info] [AutoSync] Triggered by Interval
+2026-12-06 22:25:13.021 [info] Sync started.
+2026-12-06 22:25:14.255 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:25:14.308 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:25:14.619 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:25:14.637 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:25:14.640 [info] Sync done. Took 1618ms
+2026-12-06 22:30:14.992 [info] [AutoSync] Triggered by Interval
+2026-12-06 22:30:14.993 [info] Sync started.
+2026-12-06 22:30:15.813 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:30:15.868 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:30:16.205 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:30:16.221 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:30:16.223 [info] Sync done. Took 1230ms
+2026-12-06 22:35:16.549 [info] [AutoSync] Triggered by Interval
+2026-12-06 22:35:16.550 [info] Sync started.
+2026-12-06 22:35:17.480 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:35:17.615 [info] GlobalState: No changes found during synchronizing ui state.
+2026-12-06 22:35:18.044 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:35:18.070 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:35:18.072 [info] Sync done. Took 1522ms
+2026-12-06 22:36:37.019 [info] [AutoSync] Triggered by Activity
+2026-12-06 22:36:37.019 [info] Sync started.
+2026-12-06 22:36:38.174 [info] Settings: No changes found during synchronizing settings.
+2026-12-06 22:36:38.666 [info] GlobalState: Updated remote ui state. Updated: recently.opened.
+2026-12-06 22:36:38.702 [info] GlobalState: Updated last synchronized ui state
+2026-12-06 22:36:39.102 [info] Extensions: No changes found during synchronizing extensions.
+2026-12-06 22:36:39.114 [info] Prompts: No changes found during synchronizing prompts.
+2026-12-06 22:36:39.116 [info] Sync done. Took 2096ms

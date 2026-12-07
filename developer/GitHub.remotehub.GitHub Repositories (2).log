@@ -1,0 +1,425 @@
+2026-12-06 22:14:15.771 [warning] Running on the web in a webworker; workspaceId=586575f4; storageUri=vscode-userdata:/User/globalStorage/github.remotehub
+2026-12-06 22:14:15.771 [info] [    2] ChangeStore.getWorkspacesWithChanges()
+2026-12-06 22:14:15.771 [info] [    6] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/settings.json)
+2026-12-06 22:14:15.771 [info] [    8] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/tasks.json)
+2026-12-06 22:14:15.771 [info] [   10] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/launch.json)
+2026-12-06 22:14:15.771 [info] [   12] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/mcp.json)
+2026-12-06 22:14:15.771 [info] [   24] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.claude/settings.json)
+2026-12-06 22:14:15.772 [info] [   26] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/copilot/settings.json)
+2026-12-06 22:14:15.772 [info] [   28] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.mcp.json)
+2026-12-06 22:14:15.772 [info] [   30] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.git/config)
+2026-12-06 22:14:15.772 [info] [   32] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/extensions.json)
+2026-12-06 22:14:15.772 [info] [    6] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/settings.json): Not found; no operations
+2026-12-06 22:14:15.772 [info] [    8] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/tasks.json): Not found; no operations
+2026-12-06 22:14:15.772 [info] [    6] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/settings.json) took 20 ms
+2026-12-06 22:14:15.772 [info] [   10] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/launch.json): Not found; no operations
+2026-12-06 22:14:15.773 [info] [    8] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/tasks.json) took 24 ms
+2026-12-06 22:14:15.773 [info] [   12] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/mcp.json): Not found; no operations
+2026-12-06 22:14:15.773 [info] [    2] ChangeStore.getWorkspacesWithChanges() took 134 ms
+2026-12-06 22:14:15.773 [info] [   10] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/launch.json) took 25 ms
+2026-12-06 22:14:15.773 [info] [   12] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/mcp.json) took 26 ms
+2026-12-06 22:14:15.773 [info] [   24] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.claude/settings.json): Not found; no operations
+2026-12-06 22:14:15.773 [info] [   26] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/copilot/settings.json): Not found; no operations
+2026-12-06 22:14:15.773 [info] [   24] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.claude/settings.json) took 37 ms
+2026-12-06 22:14:15.774 [info] [   28] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.mcp.json): Not found; no operations
+2026-12-06 22:14:15.774 [info] [   26] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/copilot/settings.json) took 39 ms
+2026-12-06 22:14:15.774 [info] [   30] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.git/config): Not found; no operations
+2026-12-06 22:14:15.774 [info] [   28] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.mcp.json) took 42 ms
+2026-12-06 22:14:15.774 [info] [   32] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/extensions.json): Not found; no operations
+2026-12-06 22:14:15.774 [info] [   30] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.git/config) took 43 ms
+2026-12-06 22:14:15.774 [info] [   32] ChangeStore.readFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.vscode/extensions.json) took 44 ms
+2026-12-06 22:14:15.774 [info] [   45] GitHub.createMetadata(vscode-vfs://github/Mastercard/oauth1-signer-java, undefined)
+2026-12-06 22:14:15.774 [info] Parsed metadata for vscode-vfs://github/Mastercard/oauth1-signer-java: name Mastercard/oauth1-signer-java, owner Mastercard, name oauth1-signer-java, ref undefined
+2026-12-06 22:14:15.775 [info] [   46] GitHub.ensureAuthenticated
+2026-12-06 22:14:15.775 [info] [   47] GitHub.sync(vscode-vfs://github/Mastercard/oauth1-signer-java, resolution=0, to=undefined)
+2026-12-06 22:14:15.775 [info] [   48] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=true, to=undefined)
+2026-12-06 22:14:15.775 [info] [   49] GitHub.sync(vscode-vfs://github/Mastercard/oauth1-signer-java, resolution=0, to=undefined)
+2026-12-06 22:14:15.775 [info] [   50] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=true, to=undefined)
+2026-12-06 22:14:15.877 [info] [   46] GitHub.ensureAuthenticated took 253 ms
+2026-12-06 22:14:19.329 [info] [   45] GitHub.createMetadata(vscode-vfs://github/Mastercard/oauth1-signer-java, undefined) • Prefetching tree for 3bd32aa3507603ab56e070df7af96652eb2d257e...
+2026-12-06 22:14:19.329 [info] [   52] GitHub.createFileTree(github://github/Mastercard/oauth1-signer-java:3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:14:19.330 [info] [   53] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:undefined)
+2026-12-06 22:14:19.331 [info] [   54] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:)
+2026-12-06 22:14:19.332 [info] [   55] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:.vscode)
+2026-12-06 22:14:19.332 [info] [   52] GitHub.createFileTree(github://github/Mastercard/oauth1-signer-java:3bd32aa3507603ab56e070df7af96652eb2d257e) took 7 ms
+2026-12-06 22:14:19.333 [warning] [   45] GitHub.createMetadata(vscode-vfs://github/Mastercard/oauth1-signer-java, undefined) took 1414 ms • HEAD=3bd32aa3507603ab56e070df7af96652eb2d257e
+2026-12-06 22:14:19.339 [info] [   54] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:): Tree=3bd32aa3507603ab56e070df7af96652eb2d257e; Tree query took 107 ms • Waiting for permissions...
+2026-12-06 22:14:19.339 [info] [   54] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:) Permissions query took 0 ms • Filling trie...
+2026-12-06 22:14:19.340 [info] [   54] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:) took 110 ms (Filling trie took 2 ms) • Tree=3bd32aa3507603ab56e070df7af96652eb2d257e
+2026-12-06 22:14:19.341 [error] eval
+HttpError: Not Found
+2026-12-06 22:14:19.341 [warning] [   55] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:.vscode) took 582 ms (Tree query took 582 ms)• Loading for path=.vscode failed; HttpError: Not Found
+2026-12-06 22:14:19.342 [info] [   53] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:undefined): Tree=3bd32aa3507603ab56e070df7af96652eb2d257e; Tree query took 591 ms • Waiting for permissions...
+2026-12-06 22:14:19.342 [info] [   53] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:undefined) Permissions query took 1 ms • Filling trie...
+2026-12-06 22:14:19.343 [warning] [   53] FileTree.load(3bd32aa3507603ab56e070df7af96652eb2d257e:undefined) took 601 ms (Filling trie took 7 ms) • Tree=3bd32aa3507603ab56e070df7af96652eb2d257e
+2026-12-06 22:14:19.343 [info] [   58] FileTree.loadAllContent(3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:14:19.344 [info] [   59] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:14:19.348 [info] [   59] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:14:19.348 [info] [   59] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:14:19.627 [info] [   97] getFileContents
+2026-12-06 22:14:19.644 [warning] [    1] Time to root directory took 4085 ms
+2026-12-06 22:14:19.960 [info] [  128] getFileContents
+2026-12-06 22:14:19.975 [warning] [   50] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=true, to=undefined) took 4228 ms • Up to date
+2026-12-06 22:14:19.976 [warning] [   49] GitHub.sync(vscode-vfs://github/Mastercard/oauth1-signer-java, resolution=0, to=undefined) took 4229 ms • to=3bd32aa3507603ab56e070df7af96652eb2d257e
+2026-12-06 22:14:19.984 [warning] [   48] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=true, to=undefined) took 4237 ms • Up to date
+2026-12-06 22:14:19.985 [warning] [   47] GitHub.sync(vscode-vfs://github/Mastercard/oauth1-signer-java, resolution=0, to=undefined) took 4239 ms • to=3bd32aa3507603ab56e070df7af96652eb2d257e
+2026-12-06 22:14:20.070 [info] [   97] getFileContentsRetrieved .gitignore from web took 496 ms
+2026-12-06 22:14:20.552 [warning] [  128] getFileContentsRetrieved pom.xml from web took 503 ms
+2026-12-06 22:14:20.565 [warning] [   59] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 2700 ms (Getting .tar from disk took 2697 ms) • Skipped download
+2026-12-06 22:14:20.566 [warning] [   58] FileTree.loadAllContent(3bd32aa3507603ab56e070df7af96652eb2d257e) took 2704 ms (Tar cache query took 2704 ms) • No cached Tar
+2026-12-06 22:14:23.358 [info] [  169] getFileContents
+2026-12-06 22:14:23.359 [info] [  170] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:14:23.362 [info] [  170] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:14:23.363 [info] [  170] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:14:23.652 [info] [  170] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 448 ms (Getting .tar from disk took 445 ms) • Skipped download
+2026-12-06 22:14:23.762 [warning] [  169] getFileContentsRetrieved README.md from web took 559 ms
+2026-12-06 22:15:15.795 [info] [  176] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:15:15.797 [info] [  177] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:15:15.798 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:15:15.798 [info] [  177] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 32 ms • Unable to fetch branch tips
+2026-12-06 22:15:15.799 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:15:15.991 [warning] [  176] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 507 ms • No changes detected
+2026-12-06 22:15:53.395 [info] [  200] GitHub.sync(vscode-vfs://github/Mastercard/undefined, resolution=0, to=undefined)
+2026-12-06 22:15:53.401 [info] [  201] GitHub.fetch(vscode-vfs://github/Mastercard/undefined, force=true, to=undefined)
+2026-12-06 22:15:53.402 [info] [  203] GitHub.createMetadata(vscode-vfs://github/Mastercard/undefined, undefined)
+2026-12-06 22:15:53.404 [info] Parsed metadata for vscode-vfs://github/Mastercard/undefined: name Mastercard/undefined, owner Mastercard, name undefined, ref undefined
+2026-12-06 22:15:53.885 [error] eval
+GraphqlResponseError: Request failed due to following response errors:
+ - Could not resolve to a Repository with the name 'Mastercard/undefined'.
+2026-12-06 22:15:53.888 [info] [  203] GitHub.createMetadata(vscode-vfs://github/Mastercard/undefined, undefined) took 496 ms
+2026-12-06 22:15:53.891 [warning] [  201] GitHub.fetch(vscode-vfs://github/Mastercard/undefined, force=true, to=undefined) took 506 ms
+2026-12-06 22:15:53.896 [warning] [  200] GitHub.sync(vscode-vfs://github/Mastercard/undefined, resolution=0, to=undefined) took 508 ms
+2026-12-06 22:16:15.549 [info] [  222] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:16:15.558 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:16:15.561 [info] [  222] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 14 ms • Unable to fetch branch tips
+2026-12-06 22:16:15.564 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:16:16.356 [info] [  223] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:16:16.382 [info] [  223] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 384 ms • No changes detected
+2026-12-06 22:17:15.905 [info] [  224] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:17:15.906 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:17:15.907 [info] [  224] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 17 ms • Unable to fetch branch tips
+2026-12-06 22:17:15.908 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:17:16.388 [info] [  225] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:17:17.035 [warning] [  225] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 646 ms • No changes detected
+2026-12-06 22:18:15.598 [info] [  229] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:18:15.609 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:18:15.622 [info] [  229] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 16 ms • Unable to fetch branch tips
+2026-12-06 22:18:15.633 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:18:17.056 [info] [  230] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:18:17.655 [warning] [  230] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 596 ms • No changes detected
+2026-12-06 22:19:15.638 [info] [  231] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:19:15.640 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:19:15.643 [info] [  231] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 16 ms • Unable to fetch branch tips
+2026-12-06 22:19:15.646 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:19:17.648 [info] [  232] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:19:18.290 [warning] [  232] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 647 ms • No changes detected
+2026-12-06 22:20:15.655 [info] [  237] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:20:15.659 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:20:15.663 [info] [  237] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 11 ms • Unable to fetch branch tips
+2026-12-06 22:20:15.666 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:20:18.377 [info] [  238] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:20:18.768 [info] [  238] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 466 ms • No changes detected
+2026-12-06 22:21:15.691 [info] [  247] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:21:15.692 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:21:15.693 [info] [  247] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 12 ms • Unable to fetch branch tips
+2026-12-06 22:21:15.694 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:21:18.799 [info] [  248] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:21:19.373 [warning] [  248] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 605 ms • No changes detected
+2026-12-06 22:21:23.004 [info] [  250] getFileContents
+2026-12-06 22:21:23.004 [info] [  251] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:21:23.007 [info] [  251] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:21:23.008 [info] [  251] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:21:23.073 [info] [  251] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 198 ms (Getting .tar from disk took 194 ms) • Skipped download
+2026-12-06 22:21:23.255 [info] [  250] getFileContentsRetrieved LICENSE from web took 382 ms
+2026-12-06 22:22:15.698 [info] [  269] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:22:15.706 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:22:15.711 [info] [  269] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 15 ms • Unable to fetch branch tips
+2026-12-06 22:22:15.714 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:22:19.397 [info] [  277] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:22:20.079 [warning] [  277] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 677 ms • No changes detected
+2026-12-06 22:23:07.846 [info] [  323] getFileContents
+2026-12-06 22:23:07.846 [info] [  324] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:23:07.849 [info] [  324] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:23:07.849 [info] [  324] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:23:07.943 [info] [  324] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 206 ms (Getting .tar from disk took 203 ms) • Skipped download
+2026-12-06 22:23:08.481 [warning] [  323] getFileContentsRetrieved .github/pull_request_template.md from web took 738 ms
+2026-12-06 22:23:15.721 [info] [  328] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:23:15.728 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:23:15.734 [info] [  328] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 11 ms • Unable to fetch branch tips
+2026-12-06 22:23:15.738 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:23:17.252 [info] [  330] getFileContents
+2026-12-06 22:23:17.252 [info] [  331] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:23:17.254 [info] [  331] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:23:17.255 [info] [  331] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:23:17.290 [info] [  331] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 233 ms (Getting .tar from disk took 231 ms) • Skipped download
+2026-12-06 22:23:17.629 [warning] [  330] getFileContentsRetrieved .github/ISSUE_TEMPLATE/feature_request.md from web took 578 ms
+2026-12-06 22:23:20.078 [info] [  335] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:23:20.485 [info] [  335] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 421 ms • No changes detected
+2026-12-06 22:23:27.864 [info] [  337] getFileContents
+2026-12-06 22:23:27.864 [info] [  338] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:23:27.866 [info] [  338] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:23:27.867 [info] [  338] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:23:27.924 [info] [  338] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 132 ms (Getting .tar from disk took 130 ms) • Skipped download
+2026-12-06 22:23:28.320 [info] [  337] getFileContentsRetrieved .github/workflows/broken-links.yml from web took 485 ms
+2026-12-06 22:23:55.795 [info] [  343] getFileContents
+2026-12-06 22:23:55.795 [info] [  344] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:23:55.797 [info] [  344] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:23:55.798 [info] [  344] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:23:55.843 [info] [  344] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 97 ms (Getting .tar from disk took 94 ms) • Skipped download
+2026-12-06 22:23:56.288 [warning] [  343] getFileContentsRetrieved .github/workflows/maven-test.yml from web took 543 ms
+2026-12-06 22:24:15.766 [info] [  348] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:24:15.769 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:24:15.771 [info] [  348] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 10 ms • Unable to fetch branch tips
+2026-12-06 22:24:15.775 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:24:20.492 [info] [  349] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:24:20.903 [info] [  349] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 404 ms • No changes detected
+2026-12-06 22:25:15.765 [info] [  355] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:25:15.772 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:25:15.788 [info] [  355] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 8 ms • Unable to fetch branch tips
+2026-12-06 22:25:15.792 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:25:20.902 [info] [  356] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:25:21.613 [warning] [  356] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 703 ms • No changes detected
+2026-12-06 22:26:15.790 [info] [  357] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:26:15.798 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:26:15.802 [info] [  357] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 17 ms • Unable to fetch branch tips
+2026-12-06 22:26:15.806 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:26:21.613 [info] [  376] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:26:22.119 [warning] [  376] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 507 ms • No changes detected
+2026-12-06 22:26:30.293 [info] [  378] getFileContents
+2026-12-06 22:26:30.294 [info] [  379] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:30.295 [info] [  379] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:30.296 [info] [  379] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:30.365 [info] [  379] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 209 ms (Getting .tar from disk took 207 ms) • Skipped download
+2026-12-06 22:26:30.542 [info] [  378] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/HttpsUrlConnectionSignerTest.java from web took 390 ms
+2026-12-06 22:26:33.181 [info] [  389] getFileContents
+2026-12-06 22:26:33.182 [info] [  390] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.184 [info] [  390] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.184 [info] [  390] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.193 [info] [  393] getFileContents
+2026-12-06 22:26:33.206 [info] [  396] getFileContents
+2026-12-06 22:26:33.259 [info] [  399] getFileContents
+2026-12-06 22:26:33.282 [info] [  390] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 156 ms (Getting .tar from disk took 152 ms) • Skipped download
+2026-12-06 22:26:33.378 [info] [  402] getFileContents
+2026-12-06 22:26:33.379 [info] [  403] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.392 [info] [  403] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.393 [info] [  403] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.430 [info] [  406] getFileContents
+2026-12-06 22:26:33.469 [info] [  409] getFileContents
+2026-12-06 22:26:33.476 [info] [  403] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 154 ms (Getting .tar from disk took 132 ms) • Skipped download
+2026-12-06 22:26:33.483 [info] [  412] getFileContents
+2026-12-06 22:26:33.484 [info] [  413] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.498 [info] [  413] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.499 [info] [  413] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.509 [info] [  416] getFileContents
+2026-12-06 22:26:33.533 [info] [  419] getFileContents
+2026-12-06 22:26:33.539 [info] [  413] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 54 ms (Getting .tar from disk took 53 ms) • Skipped download
+2026-12-06 22:26:33.552 [info] [  422] getFileContents
+2026-12-06 22:26:33.553 [info] [  423] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.562 [info] [  423] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.563 [info] [  423] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.582 [info] [  426] getFileContents
+2026-12-06 22:26:33.589 [info] [  389] getFileContentsRetrieved src/main/java/com/mastercard/developer/interceptors/HttpExecuteOAuth1Interceptor.java from web took 475 ms
+2026-12-06 22:26:33.599 [info] [  429] getFileContents
+2026-12-06 22:26:33.609 [info] [  423] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 50 ms (Getting .tar from disk took 49 ms) • Skipped download
+2026-12-06 22:26:33.610 [info] [  396] getFileContentsRetrieved src/main/java/com/mastercard/developer/interceptors/OkHttpOAuth1Interceptor.java from web took 402 ms
+2026-12-06 22:26:33.612 [info] [  393] getFileContentsRetrieved src/main/java/com/mastercard/developer/interceptors/OkHttp2OAuth1Interceptor.java from web took 419 ms
+2026-12-06 22:26:33.631 [info] [  432] getFileContents
+2026-12-06 22:26:33.633 [info] [  433] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.639 [info] [  433] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.642 [info] [  433] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.647 [info] [  436] getFileContents
+2026-12-06 22:26:33.655 [info] [  439] getFileContents
+2026-12-06 22:26:33.656 [info] [  399] getFileContentsRetrieved src/main/java/com/mastercard/developer/interceptors/OpenFeignOAuth1Interceptor.java from web took 393 ms
+2026-12-06 22:26:33.671 [info] [  442] getFileContents
+2026-12-06 22:26:33.680 [info] [  445] getFileContents
+2026-12-06 22:26:33.686 [info] [  433] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 66 ms (Getting .tar from disk took 64 ms) • Skipped download
+2026-12-06 22:26:33.693 [info] [  448] getFileContents
+2026-12-06 22:26:33.693 [info] [  449] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.695 [info] [  449] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.697 [info] [  449] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.702 [info] [  452] getFileContents
+2026-12-06 22:26:33.713 [info] [  455] getFileContents
+2026-12-06 22:26:33.726 [info] [  458] getFileContents
+2026-12-06 22:26:33.727 [info] [  449] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 32 ms (Getting .tar from disk took 31 ms) • Skipped download
+2026-12-06 22:26:33.732 [info] [  461] getFileContents
+2026-12-06 22:26:33.733 [info] [  462] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.738 [info] [  462] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.739 [info] [  462] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.746 [info] [  465] getFileContents
+2026-12-06 22:26:33.757 [info] [  468] getFileContents
+2026-12-06 22:26:33.772 [info] [  471] getFileContents
+2026-12-06 22:26:33.773 [info] [  462] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 37 ms (Getting .tar from disk took 36 ms) • Skipped download
+2026-12-06 22:26:33.777 [info] [  474] getFileContents
+2026-12-06 22:26:33.778 [info] [  475] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.781 [info] [  475] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.782 [info] [  475] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.787 [info] [  478] getFileContents
+2026-12-06 22:26:33.799 [info] [  481] getFileContents
+2026-12-06 22:26:33.802 [info] [  475] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 24 ms (Getting .tar from disk took 23 ms) • Skipped download
+2026-12-06 22:26:33.811 [info] [  484] getFileContents
+2026-12-06 22:26:33.812 [info] [  485] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.816 [info] [  485] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.817 [info] [  485] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.827 [info] [  488] getFileContents
+2026-12-06 22:26:33.833 [warning] [  402] getFileContentsRetrieved src/main/java/com/mastercard/developer/interceptors/SpringWebfluxOAuth1Interceptor.java from web took 512 ms
+2026-12-06 22:26:33.835 [info] [  406] getFileContentsRetrieved src/main/java/com/mastercard/developer/oauth/OAuth.java from web took 407 ms
+2026-12-06 22:26:33.845 [info] [  491] getFileContents
+2026-12-06 22:26:33.849 [info] [  485] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 37 ms (Getting .tar from disk took 36 ms) • Skipped download
+2026-12-06 22:26:33.851 [info] [  412] getFileContentsRetrieved src/main/java/com/mastercard/developer/oauth/Util.java from web took 367 ms
+2026-12-06 22:26:33.858 [info] [  494] getFileContents
+2026-12-06 22:26:33.859 [info] [  495] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:26:33.863 [info] [  495] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:26:33.864 [info] [  495] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:26:33.876 [info] [  498] getFileContents
+2026-12-06 22:26:33.882 [info] [  416] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/AbstractSigner.java from web took 373 ms
+2026-12-06 22:26:33.890 [info] [  501] getFileContents
+2026-12-06 22:26:33.894 [info] [  495] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 34 ms (Getting .tar from disk took 33 ms) • Skipped download
+2026-12-06 22:26:33.905 [info] [  419] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/ApacheHttpClient4Signer.java from web took 368 ms
+2026-12-06 22:26:33.907 [info] [  409] getFileContentsRetrieved src/main/java/com/mastercard/developer/oauth/SignatureMethod.java from web took 435 ms
+2026-12-06 22:26:34.135 [info] [  429] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/OkHttp2Signer.java from web took 329 ms
+2026-12-06 22:26:34.137 [info] [  422] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/GoogleApiClientSigner.java from web took 377 ms
+2026-12-06 22:26:34.138 [info] [  426] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/HttpsUrlConnectionSigner.java from web took 376 ms
+2026-12-06 22:26:34.139 [info] [  436] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/OpenFeignSigner.java from web took 338 ms
+2026-12-06 22:26:34.140 [info] [  432] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/OkHttpSigner.java from web took 372 ms
+2026-12-06 22:26:34.141 [info] [  439] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/SpringHttpRequestSigner.java from web took 347 ms
+2026-12-06 22:26:34.143 [info] [  445] getFileContentsRetrieved src/main/java/com/mastercard/developer/utils/AuthenticationUtils.java from web took 317 ms
+2026-12-06 22:26:34.144 [info] [  442] getFileContentsRetrieved src/main/java/com/mastercard/developer/signers/SpringWebfluxSigner.java from web took 333 ms
+2026-12-06 22:26:34.231 [info] [  448] getFileContentsRetrieved src/main/java/com/mastercard/developer/utils/SecurityUtils.java from web took 369 ms
+2026-12-06 22:26:34.232 [info] [  452] getFileContentsRetrieved src/test/java/com/mastercard/developer/interceptors/HttpExecuteOAuth1InterceptorTest.java from web took 362 ms
+2026-12-06 22:26:34.234 [info] [  455] getFileContentsRetrieved src/test/java/com/mastercard/developer/interceptors/OkHttp2OAuth1InterceptorTest.java from web took 359 ms
+2026-12-06 22:26:34.235 [info] [  461] getFileContentsRetrieved src/test/java/com/mastercard/developer/interceptors/OpenFeignOAuth1InterceptorTest.java from web took 341 ms
+2026-12-06 22:26:34.236 [info] [  458] getFileContentsRetrieved src/test/java/com/mastercard/developer/interceptors/OkHttpOAuth1InterceptorTest.java from web took 357 ms
+2026-12-06 22:26:34.237 [info] [  468] getFileContentsRetrieved src/test/java/com/mastercard/developer/oauth/OAuthTest.java from web took 345 ms
+2026-12-06 22:26:34.238 [info] [  471] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/ApacheHttpClient4SignerTest.java from web took 351 ms
+2026-12-06 22:26:34.239 [info] [  474] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/GoogleApiClientSignerTest.java from web took 348 ms
+2026-12-06 22:26:34.240 [info] [  478] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/OkHttp2SignerTest.java from web took 340 ms
+2026-12-06 22:26:34.241 [info] [  481] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/OkHttpSignerTest.java from web took 335 ms
+2026-12-06 22:26:34.272 [info] [  465] getFileContentsRetrieved src/test/java/com/mastercard/developer/interceptors/SpringWebfluxOAuth1InterceptorTest.java from web took 416 ms
+2026-12-06 22:26:34.274 [info] [  484] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/OpenFeignSignerTest.java from web took 353 ms
+2026-12-06 22:26:34.276 [info] [  488] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/SpringHttpRequestSignerTest.java from web took 343 ms
+2026-12-06 22:26:34.278 [info] [  494] getFileContentsRetrieved src/test/java/com/mastercard/developer/test/TestUtils.java from web took 337 ms
+2026-12-06 22:26:34.279 [info] [  498] getFileContentsRetrieved src/test/java/com/mastercard/developer/utils/AuthenticationUtilsTest.java from web took 324 ms
+2026-12-06 22:26:34.281 [info] [  491] getFileContentsRetrieved src/test/java/com/mastercard/developer/signers/SpringWebfluxSignerTest.java from web took 371 ms
+2026-12-06 22:26:34.283 [info] [  501] getFileContentsRetrieved src/test/java/com/mastercard/developer/utils/SecurityUtilsTest.java from web took 376 ms
+2026-12-06 22:27:15.813 [info] [  503] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:27:15.820 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:27:15.828 [info] [  503] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 11 ms • Unable to fetch branch tips
+2026-12-06 22:27:15.830 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:27:22.135 [info] [  504] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:27:22.832 [warning] [  504] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 667 ms • No changes detected
+2026-12-06 22:28:15.916 [info] [  505] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:28:15.917 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:28:15.917 [info] [  505] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 9 ms • Unable to fetch branch tips
+2026-12-06 22:28:15.918 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:28:22.800 [info] [  506] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:28:23.445 [warning] [  506] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 647 ms • No changes detected
+2026-12-06 22:29:15.847 [info] [  507] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:29:15.851 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:29:15.854 [info] [  507] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 8 ms • Unable to fetch branch tips
+2026-12-06 22:29:15.857 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:29:23.689 [info] [  508] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:29:24.332 [warning] [  508] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 709 ms • No changes detected
+2026-12-06 22:30:15.891 [info] [  519] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:30:15.892 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:30:15.893 [info] [  519] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 12 ms • Unable to fetch branch tips
+2026-12-06 22:30:15.894 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:30:24.180 [info] [  520] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:30:24.660 [info] [  520] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 486 ms • No changes detected
+2026-12-06 22:31:15.887 [info] [  541] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:31:15.899 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:31:15.903 [info] [  541] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 15 ms • Unable to fetch branch tips
+2026-12-06 22:31:15.906 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:31:24.672 [info] [  568] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:31:25.413 [warning] [  568] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 746 ms • No changes detected
+2026-12-06 22:32:15.913 [info] [  583] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:32:15.923 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:32:15.930 [info] [  583] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 12 ms • Unable to fetch branch tips
+2026-12-06 22:32:15.933 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:32:25.424 [info] [  584] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:32:25.925 [warning] [  584] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 506 ms • No changes detected
+2026-12-06 22:33:15.942 [info] [  601] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:33:15.950 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:33:15.954 [info] [  601] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 13 ms • Unable to fetch branch tips
+2026-12-06 22:33:15.959 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:33:25.937 [info] [  602] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:33:26.695 [warning] [  602] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 762 ms • No changes detected
+2026-12-06 22:34:15.967 [info] [  607] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:34:15.984 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:34:15.987 [info] [  607] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 24 ms • Unable to fetch branch tips
+2026-12-06 22:34:15.990 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:34:26.704 [info] [  608] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:34:27.054 [info] [  608] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 311 ms • No changes detected
+2026-12-06 22:34:55.943 [info] [  614] getFileContents
+2026-12-06 22:34:55.944 [info] [  615] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e)
+2026-12-06 22:34:56.243 [info] [  615] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) • Getting .tar from memory...
+2026-12-06 22:34:56.244 [info] [  615] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e): Not found • Getting .tar from memory took 0 ms • Getting .tar from disk...
+2026-12-06 22:34:56.285 [info] [  615] TarPit.getTar(github/Mastercard/oauth1-signer-java/3bd32aa3507603ab56e070df7af96652eb2d257e) took 433 ms (Getting .tar from disk took 431 ms) • Skipped download
+2026-12-06 22:34:56.322 [info] [  614] getFileContentsRetrieved .github/ISSUE_TEMPLATE/bug_report.md from web took 473 ms
+2026-12-06 22:35:15.997 [info] [  619] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:35:16.005 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:35:16.009 [info] [  619] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 12 ms • Unable to fetch branch tips
+2026-12-06 22:35:16.012 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:35:27.020 [info] [  620] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:35:27.687 [warning] [  620] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 670 ms • No changes detected
+2026-12-06 22:36:16.016 [info] [  621] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:36:16.025 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:36:16.026 [info] [  621] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 10 ms • Unable to fetch branch tips
+2026-12-06 22:36:16.028 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:36:27.760 [info] [  622] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:36:27.957 [info] [  622] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 262 ms • No changes detected
+2026-12-06 22:36:37.017 [info] [  633] ChangeStore.writeFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/ISSUE_TEMPLATE/bug_report.md) — 1193, undefined
+2026-12-06 22:36:37.018 [info] [  635] ChangeStore.writeFileCore(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/ISSUE_TEMPLATE/bug_report.md) — 1193, undefined
+2026-12-06 22:36:37.027 [info] [  635] ChangeStore.writeFileCore(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/ISSUE_TEMPLATE/bug_report.md) took 7 ms
+2026-12-06 22:36:37.028 [info] [  633] ChangeStore.writeFile(vscode-vfs://github/Mastercard/oauth1-signer-java/.github/ISSUE_TEMPLATE/bug_report.md) took 14 ms
+2026-12-06 22:37:16.048 [info] [  639] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:37:16.053 [error] resolveGitHubEnterpriseHost
+Unavailable (FileSystemError): El repositorio de GitHub Enterprise no identifica una instancia configurada.
+2026-12-06 22:37:16.056 [info] [  639] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 12 ms • Unable to fetch branch tips
+2026-12-06 22:37:16.060 [error] Function.SyncOrFetchError
+Error: Unable to fetch the repository
+2026-12-06 22:37:28.567 [info] [  641] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined)
+2026-12-06 22:37:28.722 [info] [  641] GitHub.fetch(vscode-vfs://github/Mastercard/oauth1-signer-java, force=undefined, to=undefined) took 496 ms • No changes detected

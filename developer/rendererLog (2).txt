@@ -1,0 +1,223 @@
+2026-12-06 22:13:53.825 [warning] [Ventana] Ignoring the error while validating workspace folder vscode-vfs://github/Mastercard/oauth1-signer-java - ENOPRO: No se ha encontrado ningún proveedor de sistema de archivos para el recurso "vscode-vfs://github/Mastercard/oauth1-signer-java"
+2026-12-06 22:13:53.962 [warning] [Ventana] Via 'product.json#extensionEnabledApiProposals' extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-06 22:13:53.963 [warning] [Ventana] Via 'product.json#extensionEnabledApiProposals' extension 'github.vscode-pull-request-github' wants API proposal 'agentsWindowActivation' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-06 22:13:53.963 [warning] [Ventana] Via 'product.json#extensionEnabledApiProposals' extension 'github.remotehub' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-06 22:13:54.534 [warning] [Ventana] Creation of workbench contribution 'workbench.contrib.preferencesActions' took 28ms.
+2026-12-06 22:13:54.635 [warning] [Ventana] Creation of workbench contribution 'workbench.contrib.remoteStatusIndicator' took 22ms.
+2026-12-06 22:13:54.687 [info] [Ventana] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-06 22:13:54.710 [info] [Ventana] [AgentHost:remote] Initializing (remoteAuthority=none)
+2026-12-06 22:13:54.711 [warning] [Ventana] [AgentHost:remote] No remote agent connection available. Not connecting.
+2026-12-06 22:13:54.815 [warning] [Ventana] Creation of workbench contribution 'workbench.contrib.userDataProfiles' took 28ms.
+2026-12-06 22:13:56.008 [error] [Network] #2: https://main.vscode-cdn.net/extensions/marketplace.json - error GET AbortSignal.timeout is not a function
+2026-12-06 22:13:56.664 [info] [Ventana] Found additional builtin extension gallery resources in env ["https://ms-vscode.vscode-unpkg.net/ms-vscode/azure-repos/0.40.0/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-server/1.5.4/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode/0.0.75/extension","https://github.vscode-unpkg.net/GitHub/codespaces/1.18.17/extension","https://github.vscode-unpkg.net/GitHub/vscode-pull-request-github/0.184.0/extension","https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-rust/0.0.8/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-c-sharp/0.0.8/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-java/0.0.8/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-kotlin/0.0.8/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-go/0.0.8/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-php/0.0.8/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-python/0.0.7/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-cpp/0.0.7/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/anycode-typescript/0.0.7/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-explorer/0.5.0/extension","https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension"]
+2026-12-06 22:13:58.468 [warning] [Ventana] [CopilotCliAgentPluginDiscovery] Failed to read runtime plugin inventory Runtime plugin inventory is unavailable.
+2026-12-06 22:13:59.351 [info] [Ventana] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-06 22:13:59.494 [warning] [Ventana] [CopilotCliAgentPluginDiscovery] Failed to read runtime plugin inventory Runtime plugin inventory is unavailable.
+2026-12-06 22:14:00.284 [info] [Ventana] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-06 22:14:00.304 [info] [Ventana] [RemoteAgentHost] Reconciling: desired=[], current=[]
+2026-12-06 22:14:00.408 [info] [Ventana] Request to 'https://www.vscode-unpkg.net/_lp/fd90a6deb021003d28f232fd2199a70348aa3d28/1.149.0/es/vscode.pdf-preview/package' failed with status code 404
+2026-12-06 22:14:00.409 [error] [Ventana] Error
+    at dmi.readExtensionResource (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6214:41145)
+    at async R6t.localizeManifest (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2108:5611)
+    at async https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2108:5115
+2026-12-06 22:14:00.598 [error] [Ventana] TypeError: this.local.toSorted is not a function or its return value is not iterable
+    at Dkt.getEnabledLocalMcpServers (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4101:21544)
+    at nkt.sync (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4028:160768)
+    at nkt.start (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4028:160467)
+    at k6._runFn (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4034:13031)
+    at k6._run (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:33:6695)
+    at new k6 (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:33:5832)
+    at Z (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:33:8934)
+    at new kkt (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4034:12849)
+    at s._createInstance (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2196:2000)
+    at s.createInstance (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2196:1440)
+    at safeCreateContribution (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:645:50483)
+    at l (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:645:50084)
+2026-12-06 22:14:00.752 [error] [Ventana] Extension 'ms-vscode.remote-repositories' wants API proposal 'timeline' but that proposal DOES NOT EXIST. Likely, the proposal has been finalized (check 'vscode.d.ts') or was abandoned.
+2026-12-06 22:14:00.812 [info] [Ventana] Placing extension(s) vscode.git-base, vscode.github-authentication, ms-vscode.anycode, GitHub.remotehub, ms-vscode.azure-repos, GitHub.vscode-pull-request-github, ms-vscode.remote-repositories on a separate extension host.
+2026-12-06 22:14:02.439 [warning] [Ventana] [CopilotCliAgentPluginDiscovery] Failed to read runtime plugin inventory Runtime plugin inventory is unavailable.
+2026-12-06 22:14:02.825 [warning] [Ventana] WorkbenchAssignmentService: Signed-out TAS discovery timed out
+2026-12-06 22:14:03.322 [info] [Ventana] Updating additional builtin extensions cache
+2026-12-06 22:14:04.229 [info] [Cambios en la nube] Prompting to enable cloud changes, has application previously launched from Continue On flow: false
+2026-12-06 22:14:04.359 [info] [Ventana] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-12-06 22:14:06.963 [warning] [Ventana] [CopilotCliAgentPluginDiscovery] Failed to read runtime plugin inventory Runtime plugin inventory is unavailable.
+2026-12-06 22:14:06.963 [warning] [Ventana] [CopilotCliAgentPluginDiscovery] Runtime plugin inventory retry limit reached.
+2026-12-06 22:14:10.132 [error] [Network] #9: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.132 [error] [Network] #10: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-kotlin/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.132 [error] [Network] #11: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-rust/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #12: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-python/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #13: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-c-sharp/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #14: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-cpp/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #15: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-java/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #16: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-typescript/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #17: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-go/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #18: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/anycode-php/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #19: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/codespaces/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.133 [error] [Network] #20: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-server/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.134 [error] [Network] #21: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/remotehub/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.134 [error] [Network] #22: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/azure-repos/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.134 [error] [Network] #23: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/github/vscode-pull-request-github/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.134 [error] [Network] #24: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-explorer/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.134 [error] [Network] #25: https://marketplace.visualstudio.com/_apis/public/gallery/vscode/ms-vscode/remote-repositories/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.142 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.143 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-kotlin from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.144 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-rust from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.144 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-python from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.145 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-c-sharp from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.146 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-cpp from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.146 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-java from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.147 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-typescript from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.147 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-go from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.148 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-php from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.148 [error] [Ventana] Error while getting the latest version for the extension github.codespaces from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.149 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.remote-server from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.149 [error] [Ventana] Error while getting the latest version for the extension github.remotehub from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.150 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.azure-repos from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.151 [error] [Ventana] Error while getting the latest version for the extension github.vscode-pull-request-github from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.151 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.remote-explorer from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.152 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.remote-repositories from https://marketplace.visualstudio.com/_apis/public/gallery/vscode/{publisher}/{name}/latest. Trying the fallback https://www.vscode-unpkg.net/_gallery/{publisher}/{name}/latest Failed
+2026-12-06 22:14:10.166 [error] [Network] #26: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.166 [error] [Network] #27: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-kotlin/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.166 [error] [Network] #28: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-rust/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.166 [error] [Network] #29: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-python/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.166 [error] [Network] #30: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-c-sharp/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.166 [error] [Network] #31: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-cpp/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.166 [error] [Network] #32: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-java/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #33: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-typescript/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #34: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-go/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #35: https://www.vscode-unpkg.net/_gallery/ms-vscode/anycode-php/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #36: https://www.vscode-unpkg.net/_gallery/github/codespaces/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #37: https://www.vscode-unpkg.net/_gallery/ms-vscode/remote-server/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #38: https://www.vscode-unpkg.net/_gallery/github/remotehub/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #39: https://www.vscode-unpkg.net/_gallery/ms-vscode/azure-repos/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.167 [error] [Network] #40: https://www.vscode-unpkg.net/_gallery/github/vscode-pull-request-github/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.168 [error] [Network] #41: https://www.vscode-unpkg.net/_gallery/ms-vscode/remote-explorer/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.168 [error] [Network] #42: https://www.vscode-unpkg.net/_gallery/ms-vscode/remote-repositories/latest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.185 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.186 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-kotlin. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.187 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-rust. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.187 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-python. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.188 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-c-sharp. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.188 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-cpp. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.189 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-java. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.189 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-typescript. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.190 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-go. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.190 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.anycode-php. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.191 [error] [Ventana] Error while getting the latest version for the extension github.codespaces. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.191 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.remote-server. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.192 [error] [Ventana] Error while getting the latest version for the extension github.remotehub. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.192 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.azure-repos. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.193 [error] [Ventana] Error while getting the latest version for the extension github.vscode-pull-request-github. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.193 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.remote-explorer. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.194 [error] [Ventana] Error while getting the latest version for the extension ms-vscode.remote-repositories. TypeError: AbortSignal.timeout is not a function
+2026-12-06 22:14:10.213 [warning] [Ventana] [GitService][openRepository] GitExtension delegate is not set after 10 seconds. Cannot open repository.
+2026-12-06 22:14:10.689 [error] [Network] #44: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:10.693 [error] [Network] #45: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:12.284 [error] [Ventana] Canceled: Canceled
+    at Iw (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:8:1622)
+    at Jgs (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:17775)
+    at async wOt.logAndRequest (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:658:11242)
+    at async wOt.request (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:19332)
+    at async w6t.queryRawGalleryExtensions (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:58297)
+    at async w6t.queryGalleryExtensions (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:54211)
+    at async a (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:52898)
+    at async w6t.query (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:53359)
+    at async wFt.getBuiltInExtensionTranslationsUri (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6220:92017)
+    at async LDi.$fetchBuiltInBundleUri (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:655:92912)
+2026-12-06 22:14:12.289 [warning] [Ventana] [CloudSandboxApi] getSessions('github') failed: Timed out waiting for authentication provider 'github' to register.
+2026-12-06 22:14:12.290 [warning] [Ventana] [CloudSandboxAgentHost] Discovery failed: Connecting to a cloud sandbox requires a signed-in GitHub account.
+2026-12-06 22:14:12.849 [error] [Ventana] [Extension Host] TypeError: Cannot redefine property: name
+	at defineProperty (<anonymous>)
+	at n (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:3:45)
+	at Object.2031 (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:3:20301)
+	at Function.__webpack_require__ (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:35:36236)
+	at async getAICore (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:36:5586)
+	at async oneDataSystemClientFactory (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:36:6443)
+2026-12-06 22:14:12.948 [info] [Ventana] Settings Sync: Account status changed from uninitialized to available
+2026-12-06 22:14:13.217 [error] [Network] #51: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:13.219 [error] [Network] #52: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:13.353 [info] [Ventana] Migrating workspace extension storage from github.vscode-pull-request-github to GitHub.vscode-pull-request-github...
+2026-12-06 22:14:13.364 [info] [Ventana] Migrated workspace extension storage from github.vscode-pull-request-github to GitHub.vscode-pull-request-github
+2026-12-06 22:14:13.519 [info] [Ventana] Migrating workspace extension storage from github.remotehub to GitHub.remotehub...
+2026-12-06 22:14:13.520 [info] [Ventana] Migrated workspace extension storage from github.remotehub to GitHub.remotehub
+2026-12-06 22:14:15.485 [error] [Network] #56: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:15.487 [error] [Network] #57: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:15.490 [error] [Ventana] TypeError: Cannot read properties of undefined (reading 'onDidChangeTimeline')
+	at eP.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:94763)
+	at Object.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:170076)
+	at Qc.ensureProviderRegistration (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:3669)
+	at Qc.onProvidersChanged (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:1194)
+	at w._deliver (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3606)
+	at w.fire (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3924)
+	at fa.register (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:63:5308)
+	at Object.registerVirtualProviderService (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:630:52051)
+	at eval (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:195:13325)
+2026-12-06 22:14:15.539 [error] [Ventana] TypeError: Cannot read properties of undefined (reading 'onDidChangeTimeline')
+	at eP.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:94763)
+	at Object.registerTimelineProvider (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:284:170076)
+	at Qc.ensureProviderRegistration (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:3669)
+	at Qc.onProvidersChanged (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:176:1194)
+	at w._deliver (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3606)
+	at w.fire (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/api/worker/extensionHostWorkerMain.js?vscode-coi=2:28:3924)
+	at fa.register (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:63:5308)
+	at Object.registerVirtualProviderService (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:630:52169)
+	at eval (https://ms-vscode.vscode-unpkg.net/ms-vscode/remote-repositories/0.44.0/extension/dist/browser/extension.js#vscode-extension:195:13325)
+2026-12-06 22:14:15.545 [error] [Ventana] [Extension Host] TypeError: Cannot redefine property: name
+	at defineProperty (<anonymous>)
+	at n (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:3:146)
+	at Object.2031 (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:3:25695)
+	at Function.__webpack_require__ (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:35:36439)
+	at async getAICore (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:94:21244)
+	at async oneDataSystemClientFactory (https://github.vscode-unpkg.net/GitHub/remotehub/0.66.0/extension/dist/browser/extension.js#vscode-extension:94:22101)
+2026-12-06 22:14:19.140 [error] [Ventana] Canceled: Canceled
+    at Iw (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:8:1622)
+    at Jgs (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:17775)
+    at async wOt.logAndRequest (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:658:11242)
+    at async wOt.request (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:19332)
+    at async w6t.queryRawGalleryExtensions (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:58297)
+    at async w6t.queryGalleryExtensions (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:54211)
+    at async a (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:52898)
+    at async w6t.query (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:53359)
+    at async wFt.getBuiltInExtensionTranslationsUri (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6220:92017)
+    at async LDi.$fetchBuiltInBundleUri (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:655:92912)
+2026-12-06 22:14:19.474 [error] [Network] #60: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:19.477 [error] [Network] #61: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:19.620 [error] [Ventana] TypeError: this.local.toSorted is not a function or its return value is not iterable
+    at Dkt.getEnabledLocalMcpServers (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4101:21544)
+    at nkt.sync (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4028:160768)
+    at https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4028:160452
+    at qp.queue (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:32:74762)
+    at $6e.value (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4028:160437)
+    at N._deliver (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:30:3630)
+    at N._deliverQueue (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:30:3719)
+    at N.fire (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:30:4054)
+    at Dkt.queryLocalForGeneration (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4101:20867)
+    at async Dkt.queryLocal (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4101:20430)
+2026-12-06 22:14:21.253 [error] [Network] #64: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:21.256 [error] [Network] #65: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:24.885 [error] [Network] #72: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:24.887 [error] [Network] #73: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:25.137 [error] [Network] #74: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:25.140 [error] [Network] #75: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:25.146 [error] [Network] #76: https://MS-CEINTL.gallerycdn.vsassets.io/extensions/ms-ceintl/vscode-language-pack-es/1.148.2026120321/1796334003793/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:25.148 [error] [Network] #77: https://MS-CEINTL.gallery.vsassets.io/_apis/public/gallery/publisher/MS-CEINTL/extension/vscode-language-pack-es/1.148.2026120321/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:27.892 [error] [Network] #83: https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-java-pack/0.31.2026101207/1791791676531/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:27.895 [error] [Network] #84: https://vscjava.gallery.vsassets.io/_apis/public/gallery/publisher/vscjava/extension/vscode-java-pack/0.31.2026101207/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:14:27.901 [error] [Ventana] TypeError: AbortSignal.timeout is not a function
+    at Jgs (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:16813)
+    at https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:19363
+    at wOt.logAndRequest (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:658:11248)
+    at wOt.request (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6175:19343)
+    at w6t.getAsset (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2057:467)
+    at async w6t.getManifest (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:2055:63853)
+    at async pFt.canInstallGalleryExtension (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:6215:5248)
+    at async TCt.getInstallableExtensions (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4011:10659)
+    at async TCt.promptRecommendationsNotification (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4011:6337)
+    at async TCt.promptWorkspaceRecommendations (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4011:5172)
+    at async FCt.promptWorkspaceRecommendations (https://main.vscode-cdn.net/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/out/vs/workbench/workbench.web.main.internal.js:4013:15804)
+2026-12-06 22:19:04.628 [error] [Network] #89: https://main.vscode-cdn.net/extensions/marketplace.json - error GET AbortSignal.timeout is not a function
+2026-12-06 22:24:04.952 [error] [Network] #92: https://main.vscode-cdn.net/extensions/marketplace.json - error GET AbortSignal.timeout is not a function
+2026-12-06 22:26:32.107 [error] [Network] #96: https://vscjava.gallerycdn.vsassets.io/extensions/vscjava/vscode-java-pack/0.31.2026101207/1791791676531/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:26:32.110 [error] [Network] #97: https://vscjava.gallery.vsassets.io/_apis/public/gallery/publisher/vscjava/extension/vscode-java-pack/0.31.2026101207/assetbyname/Microsoft.VisualStudio.Code.Manifest - error GET AbortSignal.timeout is not a function
+2026-12-06 22:29:05.210 [error] [Network] #99: https://main.vscode-cdn.net/extensions/marketplace.json - error GET AbortSignal.timeout is not a function
+2026-12-06 22:34:05.540 [error] [Network] #102: https://main.vscode-cdn.net/extensions/marketplace.json - error GET AbortSignal.timeout is not a function
