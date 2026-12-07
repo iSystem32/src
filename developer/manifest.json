@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-27T07:27:25Z",
+  "project": {
+    "id": "d733abea-9072-49ff-a205-379844d82450",
+    "name": "e3471384-87d9-4583-bf6f-36555f30f65b",
+    "type": "OAUTH10A"
+  },
+  "environment": {
+    "name": "SANDBOX",
+    "clientId": "CaphLqgdBMBqLMfCbGAUyxPw3WIy0TyI0JKNZ9oK79997b40"
+  },
+  "services": [
+    {
+      "id": 1796,
+      "catalogId": "bill-payment-validator",
+      "name": "Bill Payment Validator",
+      "documentationUrl": "https://developer.mastercard.com/bill-payment-validator/documentation"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "sbx_signing.p12",
+      "role": "keystore",
+      "credential": {
+        "type": "SIGNING",
+        "id": "9e51812eea4b41cb88581100ffe2dec40000000000000000",
+        "alias": "b2058cc3-030f-4b8e-b78e-992be9835066",
+        "fingerprint": "a4b0eaa204a4d3055ca8a8122d019324990d8a3579cf4d8f6b09bf30764531c7",
+        "expirationDate": "2027-12-26T07:26:57Z",
+        "consumerKey": "CaphLqgdBMBqLMfCbGAUyxPw3WIy0TyI0JKNZ9oK79997b40!9e51812eea4b41cb88581100ffe2dec40000000000000000"
+      }
+    }
+  ]
+}

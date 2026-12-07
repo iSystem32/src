@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-11-28T12:43:52Z",
+  "project": {
+    "id": "f5aaeb56-bd10-449e-80de-32c0b3f93e0d",
+    "name": "tokenization_demo",
+    "type": "OAUTH10A"
+  },
+  "environment": {
+    "name": "SANDBOX",
+    "clientId": "daWOuRi2WkbDgk4NC0PL8iAKl7tULQeFxqLgPGUJa51cda14"
+  },
+  "services": [
+    {
+      "id": 4248,
+      "catalogId": "consumer-credit-analytics",
+      "name": "Consumer Credit Analytics API",
+      "documentationUrl": "https://developer.mastercard.com/consumer-credit-analytics/documentation"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "sbx_consumer-credit-analytics_mastercard-encryption.p12",
+      "services": [
+        {
+          "id": 4248,
+          "catalogId": "consumer-credit-analytics"
+        }
+      ],
+      "role": "keystore",
+      "credential": {
+        "type": "MASTERCARD_ENCRYPTION",
+        "id": "4d6ac34145ac423987350766353301a20000000000000000",
+        "alias": "fpanAdditional",
+        "fingerprint": "3a360335d5c3b9bf7b88cb1c607530f0c43a478631e07ea1f007bf37f8d72515",
+        "expirationDate": "2027-12-28T12:43:21Z"
+      }
+    },
+    {
+      "path": "sbx_consumer-credit-analytics_client-encryption.pem",
+      "services": [
+        {
+          "id": 4248,
+          "catalogId": "consumer-credit-analytics"
+        }
+      ],
+      "role": "certificate",
+      "credential": {
+        "type": "CLIENT_ENCRYPTION",
+        "id": "df180f0ba5c64245bcc673bf9e5de3770000000000000000",
+        "alias": "consumer-credit-analytics-api-ClientEnc1795869820180",
+        "fingerprint": "fcf9e3415fc1513320b45c450d4be60bc1c6295c457bc49d12f65ffdec1be24c",
+        "expirationDate": "2027-12-28T12:43:24Z"
+      }
+    }
+  ]
+}
