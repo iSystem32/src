@@ -1,0 +1,7 @@
+2026-12-17 03:45:37.119 [info] [Auth] [Thu, 17 Dec 2026 09:45:32 GMT] : [01a28364-8601-7e1f-9966-bdf63ce11c20] : @azure/msal-browser@5.16.0 : Info - 1wuc87 5.16.0
+2026-12-17 03:45:42.124 [info] [Auth] [getSessions] [all] starting
+2026-12-17 03:45:42.124 [info] [Auth] [getSessions] [all] returned 0 session(s)
+2026-12-17 03:45:49.974 [info] [Auth] [getSessions] [12f6db80-0741-4a7e-b9c5-b85d737b3a31/.default] starting
+2026-12-17 03:45:49.977 [info] [Auth] [getSessions] [12f6db80-0741-4a7e-b9c5-b85d737b3a31/.default] returned 0 session(s)
+2026-12-17 03:45:54.539 [info] [Auth] [getSessions] [all] starting
+2026-12-17 03:45:54.540 [info] [Auth] [getSessions] [all] returned 0 session(s)
